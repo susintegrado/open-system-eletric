@@ -1,0 +1,12 @@
+# Alertmanager configuration — minimal local routing
+# Alerts go to the "default" receiver (log only). Add webhooks/email to receivers.
+route:
+  group_by: ['alertname', 'severity']
+  group_wait: 30s
+  group_interval: 5m
+  repeat_interval: 4h
+  receiver: 'default'
+
+receivers:
+  - name: 'default'
+    # Log everything (no external notification configured).

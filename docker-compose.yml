@@ -1,0 +1,238 @@
+version: '3.8'
+
+services:
+  # ---------------------------------------------------------
+  # PostgreSQL Database
+  # ---------------------------------------------------------
+  postgres:
+    image: postgres:16-alpine
+    container_name: hermes-postgres
+    environment:
+      POSTGRES_DB: hermes
+      POSTGRES_USER: hermes
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-hermes_secure_pass}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-scripts:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hermes -d hermes"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+  # ---------------------------------------------------------
+  # Redis (Cache, Sessions, Celery Broker)
+  # ---------------------------------------------------------
+  redis:
+    image: redis:7-alpine
+    container_name: hermes-redis
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+  # ---------------------------------------------------------
+  # Backend API (Hermes Orchestrator)
+  # ---------------------------------------------------------
+  backend:
+    build:
+      context: ./hermes-orchestrator
+      dockerfile: Dockerfile
+    container_name: hermes-backend
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://hermes:${POSTGRES_PASSWORD:-hermes_secure_pass}@postgres:5432/hermes
+      - REDIS_URL=redis://redis:6379/0
+      - ONS_API_TOKEN=${ONS_API_TOKEN:-}
+      - ONS_API_CARGA_USERNAME=${ONS_API_CARGA_USERNAME:-}
+      - ONS_API_CARGA_PASSWORD=${ONS_API_CARGA_PASSWORD:-}
+      - CDSAPI_KEY=${CDSAPI_KEY:-}
+      - NSRDB_API_KEY=${NSRDB_API_KEY:-}
+      - NASA_API_KEY=${NASA_API_KEY:-}
+      - NASA_EARTHDATA_BEARER_TOKEN=${NASA_EARTHDATA_BEARER_TOKEN:-}
+      - INMET_BASE_URL=${INMET_BASE_URL:-https://apitempo.inmet.gov.br}
+      - INMET_API_KEY=${INMET_API_KEY:-}
+      - CCEE_CKAN_BASE_URL=${CCEE_CKAN_BASE_URL:-https://dadosabertos.ccee.org.br}
+      - CCEE_API_TOKEN=${CCEE_API_TOKEN:-}
+      - ANEEL_CKAN_BASE_URL=${ANEEL_CKAN_BASE_URL:-https://dadosabertos.aneel.gov.br}
+      - ANA_HIDROWEB_BASE_URL=${ANA_HIDROWEB_BASE_URL:-https://www.ana.gov.br/hidrowebservice}
+      - ANA_HIDROWEB_USERNAME=${ANA_HIDROWEB_USERNAME:-}
+      - ANA_HIDROWEB_PASSWORD=${ANA_HIDROWEB_PASSWORD:-}
+      - BBCE_BASE_URL=${BBCE_BASE_URL:-https://api.bbce.com.br}
+      - BBCE_EHUB_USER=${BBCE_EHUB_USER:-}
+      - BBCE_API_KEY=${BBCE_API_KEY:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - ZAI_API_KEY=${ZAI_API_KEY:-}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY:-}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-dev-secret-change-in-production}
+      - CUSTOM_DOMAIN=${CUSTOM_DOMAIN:-}
+      - LOG_LEVEL=INFO
+      - STRUCTLOG_JSON=true
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:8001:8001"  # MCP HTTP
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./hermes-orchestrator/data:/app/data
+      - ./hermes-orchestrator/models:/app/models
+      - ./hermes-orchestrator/alembic:/app/alembic
+    restart: unless-stopped
+    networks:
+      - hermes-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4G
+        reservations:
+          cpus: '1'
+          memory: 2G
+
+  # ---------------------------------------------------------
+  # Frontend (Cockpit-SIN)
+  # ---------------------------------------------------------
+  frontend:
+    build:
+      context: ./cockpit-sin
+      dockerfile: Dockerfile
+    container_name: hermes-frontend
+    environment:
+      - VITE_API_BASE=http://backend:8000
+      - VITE_WS_BASE=ws://backend:8000
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+  # ---------------------------------------------------------
+  # Ollama (Local LLM Fallback)
+  # ---------------------------------------------------------
+  ollama:
+    image: ollama/ollama:latest
+    container_name: hermes-ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+    volumes:
+      - ollama_data:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+  # ---------------------------------------------------------
+  # Prometheus (Metrics)
+  # ---------------------------------------------------------
+  prometheus:
+    image: prom/prometheus:v2.53
+    container_name: hermes-prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--storage.tsdb.retention.time=30d'
+      - '--web.enable-lifecycle'
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./monitoring/rules:/etc/prometheus/rules:ro
+      - prometheus_data:/prometheus
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+  # ---------------------------------------------------------
+  # Grafana (Dashboards)
+  # ---------------------------------------------------------
+  grafana:
+    image: grafana/grafana:10.4
+    container_name: hermes-grafana
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=${GRAFANA_PASSWORD:-admin_secure_pass}
+      - GF_USERS_ALLOW_SIGN_UP=false
+      - GF_INSTALL_PLUGINS=grafana-piechart-panel
+    volumes:
+      - ./monitoring/grafana/dashboards:/etc/grafana/provisioning/dashboards
+      - ./monitoring/grafana/datasources:/etc/grafana/provisioning/datasources
+      - grafana_data:/var/lib/grafana
+    ports:
+      - "127.0.0.1:3001:3000"
+    depends_on:
+      - prometheus
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+  # ---------------------------------------------------------
+  # Alertmanager (Alert routing for Prometheus)
+  # ---------------------------------------------------------
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    container_name: hermes-alertmanager
+    command:
+      - '--config.file=/etc/alertmanager/alertmanager.yml'
+    volumes:
+      - ./monitoring/alertmanager/config.yml:/etc/alertmanager/alertmanager.yml:ro
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+  # ---------------------------------------------------------
+  # Nginx Reverse Proxy (SSL Termination)
+  # ---------------------------------------------------------
+  nginx:
+    image: nginx:alpine
+    container_name: hermes-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+    depends_on:
+      - frontend
+      - backend
+    restart: unless-stopped
+    networks:
+      - hermes-network
+
+volumes:
+  postgres_data:
+  redis_data:
+  ollama_data:
+  prometheus_data:
+  grafana_data:
+
+networks:
+  hermes-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16

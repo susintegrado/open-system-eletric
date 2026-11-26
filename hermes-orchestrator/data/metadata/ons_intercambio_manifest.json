@@ -1,0 +1,24 @@
+{
+  "source": "ONS Dados Abertos, intercambio-nacional",
+  "dataset_url": "https://dados.ons.org.br/dataset/intercambio-nacional",
+  "retrieval_scope": "2023-2026",
+  "retrieved_at": "2026-10-11T01:28:38.703482Z",
+  "files": [
+    {
+      "file": "INTERCAMBIO_NACIONAL_2023.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_nacional_ho/INTERCAMBIO_NACIONAL_2023.parquet"
+    },
+    {
+      "file": "INTERCAMBIO_NACIONAL_2024.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_nacional_ho/INTERCAMBIO_NACIONAL_2024.parquet"
+    },
+    {
+      "file": "INTERCAMBIO_NACIONAL_2025.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_nacional_ho/INTERCAMBIO_NACIONAL_2025.parquet"
+    },
+    {
+      "file": "INTERCAMBIO_NACIONAL_2026.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_nacional_ho/INTERCAMBIO_NACIONAL_2026.parquet"
+    }
+  ]
+}

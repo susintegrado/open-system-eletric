@@ -1,0 +1,10 @@
+{
+  "name": "energetico-root",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "cd cockpit-sin && npm run build"
+  }
+}

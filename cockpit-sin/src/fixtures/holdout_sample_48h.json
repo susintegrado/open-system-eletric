@@ -1,0 +1,5490 @@
+{
+  "sample_period": {
+    "start": "2026-09-14 00:00:00",
+    "end": "2026-09-15 23:59:59",
+    "subsystem": "NE"
+  },
+  "observations_count": 192,
+  "observations": [
+    {
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20851.8675,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20851.8675,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21252.7445,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21252.7445,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21597.611,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21597.611,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21361.431,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21361.431,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21426.187,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21426.187,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21466.317,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21466.317,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19680.9225,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19680.9225,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 15482.0005,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 15482.0005,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 12128.799500000001,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 12128.799500000001,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 10713.45,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 10713.45,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 8920.5285,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 8920.5285,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7772.8885,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7772.8885,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 6680.261,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 6680.261,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 6986.6685,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 6986.6685,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7898.561,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7898.561,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 9998.556,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 9998.556,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 13043.5,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 13043.5,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 15993.159,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 15993.159,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 17873.116,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 17873.116,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19537.9545,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19537.9545,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19992.3665,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19992.3665,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20250.803,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20250.803,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20999.477,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20999.477,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21254.457,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 21254.457,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20979.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20979.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20911.2785,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20911.2785,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20809.808,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20809.808,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20106.4875,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20106.4875,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20155.3195,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20155.3195,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20533.7365,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 20533.7365,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18750.945,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18750.945,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 15246.798,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 15246.798,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 12878.4205,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 12878.4205,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 9226.118,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 9226.118,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7091.32,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7091.32,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 5743.296,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 5743.296,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 4179.7265,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 4179.7265,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 5322.2585,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 5322.2585,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7669.374,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 7669.374,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 9047.5445,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 9047.5445,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 11552.779,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 11552.779,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 14204.2105,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 14204.2105,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 16457.371,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 16457.371,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18352.4155,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18352.4155,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18939.277000000002,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18939.277000000002,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18698.7265,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 18698.7265,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19292.6005,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19292.6005,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19856.605,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "technology": "E\u00f3lica",
+      "value_mwmed": 19856.605,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 3423.373008702596,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 3049.1318908140393,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2858.2391760232713,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2560.3496883434723,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2559.860634782579,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2154.4004933675133,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2027.3291290601094,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1864.3312484063042,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1758.098570166694,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1758.5161956405639,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1765.3182320255705,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1758.2533735614352,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1743.9344234805635,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1760.0086506568064,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1803.5855187182956,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2073.71957900246,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 3577.7564990254905,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 5818.176472092734,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 7408.254070750343,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 7395.144851082696,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 7266.076092747582,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 6654.860837865638,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 4799.704327859833,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 3497.587451409035,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 3620.7764033211606,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 3161.442785964542,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2931.1744833713105,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2900.79501838896,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2760.804043276045,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2285.3891065322027,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2018.3100150850084,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1919.5527319378323,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1805.664635418786,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1812.7800609101191,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1835.1487547026738,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1845.764904170566,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1790.7024516317579,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1785.4870010227628,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 1808.5912455770704,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 2540.2100008718176,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 4287.160940389965,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 6205.405308558146,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 7575.759025408427,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 7540.8491781658595,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 7344.420028720432,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 6850.930774171658,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 4619.199239946926,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "technology": "Hidrel\u00e9trica",
+      "value_mwmed": 3474.8338654523423,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 3.0469999999999997,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 543.6283335793718,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 4276.764741118166,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 7941.409772538609,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 11615.537955730226,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 12899.367342029784,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 14043.66486745029,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 14511.002709661696,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 14177.059052685632,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 13544.42035124821,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 12683.986897750006,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 11402.520352104717,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 6348.465795897258,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 565.4531019720262,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 3.03,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 1.897,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 1.7965,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 536.8762683944453,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 5089.770835226032,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 8769.801306844816,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 11807.575641946263,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 12987.628363257514,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 12788.807520700666,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 12752.24928873168,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 12180.361452870475,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 12154.247591050254,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 13059.56002836291,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 11834.241269765113,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 6330.6643520867165,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 592.4092870170996,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 3.5095,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 4.6505,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    },
+    {
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "technology": "Solar fotovoltaica",
+      "value_mwmed": 0.0,
+      "quality": "complete"
+    }
+  ],
+  "forecasts_count": 528,
+  "forecasts": [
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 00:00:00.000000",
+      "p10": 20231.001384308347,
+      "p50": 20817.177967356045,
+      "p90": 20983.146801478393
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 01:00:00.000000",
+      "p10": 20570.218746884726,
+      "p50": 21182.037992210473,
+      "p90": 21212.04719318846
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 02:00:00.000000",
+      "p10": 21001.02488495586,
+      "p50": 21343.198080499304,
+      "p90": 21561.96440299142
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 03:00:00.000000",
+      "p10": 20970.530329695008,
+      "p50": 21137.790132566315,
+      "p90": 21340.28199656343
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 04:00:00.000000",
+      "p10": 20172.393182509742,
+      "p50": 20536.108798390283,
+      "p90": 20726.655560485353
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 05:00:00.000000",
+      "p10": 18100.913765368532,
+      "p50": 18837.508642357625,
+      "p90": 19459.343056865535
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 06:00:00.000000",
+      "p10": 15447.475853552694,
+      "p50": 16536.10771727763,
+      "p90": 16780.377043773125
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 07:00:00.000000",
+      "p10": 11898.892151103833,
+      "p50": 13664.874031046973,
+      "p90": 13554.372207683558
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 08:00:00.000000",
+      "p10": 9851.103670805036,
+      "p50": 10442.63199239552,
+      "p90": 11000.156855175648
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 09:00:00.000000",
+      "p10": 7756.631318800244,
+      "p50": 9584.630291729532,
+      "p90": 9703.150600634277
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 10:00:00.000000",
+      "p10": 6752.195932391577,
+      "p50": 7599.291931577035,
+      "p90": 8066.589144039864
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 11:00:00.000000",
+      "p10": 6301.935210317304,
+      "p50": 6553.024555620067,
+      "p90": 7143.28354005358
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 12:00:00.000000",
+      "p10": 6142.524474580221,
+      "p50": 6635.185483688578,
+      "p90": 7142.955217100867
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 13:00:00.000000",
+      "p10": 7661.230824001538,
+      "p50": 7944.641100029075,
+      "p90": 8354.947018768135
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 14:00:00.000000",
+      "p10": 8890.006116450928,
+      "p50": 9796.523852285902,
+      "p90": 9950.384843548238
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 15:00:00.000000",
+      "p10": 11304.024762171233,
+      "p50": 12636.350740815577,
+      "p90": 13730.150834484906
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 16:00:00.000000",
+      "p10": 15001.547672343902,
+      "p50": 16139.014542059344,
+      "p90": 16931.642910236376
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 17:00:00.000000",
+      "p10": 16620.10149290093,
+      "p50": 17663.211139985833,
+      "p90": 18434.10774886875
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 18:00:00.000000",
+      "p10": 18051.23598061036,
+      "p50": 19163.171057556516,
+      "p90": 19356.934575027517
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 19:00:00.000000",
+      "p10": 19493.809746618623,
+      "p50": 20116.475395345147,
+      "p90": 20701.982151633314
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 20:00:00.000000",
+      "p10": 20096.137555892845,
+      "p50": 20641.680017335377,
+      "p90": 20995.797102823773
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 21:00:00.000000",
+      "p10": 20089.787597534927,
+      "p50": 20685.0310983717,
+      "p90": 20958.29923981137
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 22:00:00.000000",
+      "p10": 20364.517124916092,
+      "p50": 21057.5801626728,
+      "p90": 21448.74570602634
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-14 23:00:00.000000",
+      "p10": 20590.684296692496,
+      "p50": 21279.56632345113,
+      "p90": 21550.884130610946
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 00:00:00.000000",
+      "p10": 20682.161119580513,
+      "p50": 21061.62110770332,
+      "p90": 21140.67592797368
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 01:00:00.000000",
+      "p10": 20575.777667379887,
+      "p50": 20901.029984289933,
+      "p90": 21131.09724350357
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 02:00:00.000000",
+      "p10": 20538.413590501565,
+      "p50": 20577.636297087192,
+      "p90": 20889.650548652797
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 03:00:00.000000",
+      "p10": 19163.761818294573,
+      "p50": 19055.597170526165,
+      "p90": 19888.98488796105
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 04:00:00.000000",
+      "p10": 19364.834438771362,
+      "p50": 19748.430726160084,
+      "p90": 20193.873604519475
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 05:00:00.000000",
+      "p10": 17866.95117799337,
+      "p50": 18527.933792868047,
+      "p90": 18974.79645258904
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 06:00:00.000000",
+      "p10": 15098.065325906347,
+      "p50": 15586.643207215811,
+      "p90": 16428.862334456342
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 07:00:00.000000",
+      "p10": 12466.323995996372,
+      "p50": 13226.517833928712,
+      "p90": 13774.02517618078
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 08:00:00.000000",
+      "p10": 9955.367062037658,
+      "p50": 11337.539730502596,
+      "p90": 11977.435470223398
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 09:00:00.000000",
+      "p10": 6838.724637458961,
+      "p50": 7197.242451279163,
+      "p90": 7721.350983123693
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 10:00:00.000000",
+      "p10": 5576.237533229748,
+      "p50": 6406.687196784334,
+      "p90": 6782.974570613134
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 11:00:00.000000",
+      "p10": 4711.663530326222,
+      "p50": 4995.282022927414,
+      "p90": 5678.398031899019
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 12:00:00.000000",
+      "p10": 4078.5350525651897,
+      "p50": 4399.945938366048,
+      "p90": 4814.895105531615
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 13:00:00.000000",
+      "p10": 6133.613731079162,
+      "p50": 7548.898488292865,
+      "p90": 8426.198973259503
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 14:00:00.000000",
+      "p10": 9421.518735730568,
+      "p50": 9780.616615414014,
+      "p90": 10771.921038564427
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 15:00:00.000000",
+      "p10": 10666.63768482511,
+      "p50": 11632.1088022301,
+      "p90": 12020.182929081504
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 16:00:00.000000",
+      "p10": 13708.318198620682,
+      "p50": 14206.179064952687,
+      "p90": 14743.301930694013
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 17:00:00.000000",
+      "p10": 15471.56365295811,
+      "p50": 16583.64094715476,
+      "p90": 17010.440646347335
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 18:00:00.000000",
+      "p10": 17137.252760491116,
+      "p50": 18038.35030217908,
+      "p90": 18405.82940273857
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 19:00:00.000000",
+      "p10": 18567.226609377638,
+      "p50": 19582.650929459058,
+      "p90": 19782.742950917425
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 20:00:00.000000",
+      "p10": 19041.5253034417,
+      "p50": 19834.21214865813,
+      "p90": 20135.582080117973
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 21:00:00.000000",
+      "p10": 18668.24564864321,
+      "p50": 19440.190817964918,
+      "p90": 19591.708164088897
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 22:00:00.000000",
+      "p10": 19385.219214229262,
+      "p50": 19863.01328721742,
+      "p90": 20145.943132795095
+    },
+    {
+      "model": "lightgbm_quantile",
+      "timestamp": "2026-09-15 23:00:00.000000",
+      "p10": 19877.21843002898,
+      "p50": 20335.80377507426,
+      "p90": 20907.498290628275
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 00:00:00",
+      "p10": 20325.642679199314,
+      "p50": 20807.78371060722,
+      "p90": 21289.924742015122
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 01:00:00",
+      "p10": 20753.326581041627,
+      "p50": 21091.699634138316,
+      "p90": 21430.072687235006
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 02:00:00",
+      "p10": 21059.53962718286,
+      "p50": 21358.251632693777,
+      "p90": 21656.963638204692
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 03:00:00",
+      "p10": 20972.5375595391,
+      "p50": 21259.76167280328,
+      "p90": 21546.98578606746
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 04:00:00",
+      "p10": 20535.167779546202,
+      "p50": 20809.816276994094,
+      "p90": 21084.464774441985
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 05:00:00",
+      "p10": 18141.070511075894,
+      "p50": 19081.4450400253,
+      "p90": 20021.819568974708
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 06:00:00",
+      "p10": 15017.178197471978,
+      "p50": 16247.898210185498,
+      "p90": 17478.61822289902
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 07:00:00",
+      "p10": 11816.424892079376,
+      "p50": 13071.051083226475,
+      "p90": 14325.677274373575
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 08:00:00",
+      "p10": 9017.990237814673,
+      "p50": 10077.349043572134,
+      "p90": 11136.707849329596
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 09:00:00",
+      "p10": 8680.309822141611,
+      "p50": 9577.762909082772,
+      "p90": 10475.215996023933
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 10:00:00",
+      "p10": 6697.69322303728,
+      "p50": 7484.1011159381305,
+      "p90": 8270.50900883898
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 11:00:00",
+      "p10": 6096.684650674393,
+      "p50": 6841.446661202407,
+      "p90": 7586.208671730421
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 12:00:00",
+      "p10": 5649.282287740965,
+      "p50": 6601.381594338272,
+      "p90": 7553.4809009355795
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 13:00:00",
+      "p10": 7271.957973512885,
+      "p50": 8398.607184283406,
+      "p90": 9525.256395053928
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 14:00:00",
+      "p10": 8167.261924728501,
+      "p50": 9503.158678399703,
+      "p90": 10839.055432070905
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 15:00:00",
+      "p10": 10831.273717127504,
+      "p50": 12478.229578795404,
+      "p90": 14125.185440463305
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 16:00:00",
+      "p10": 14421.62653102242,
+      "p50": 15720.699859638726,
+      "p90": 17019.77318825503
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 17:00:00",
+      "p10": 16787.486591578265,
+      "p50": 17939.260178641052,
+      "p90": 19091.03376570384
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 18:00:00",
+      "p10": 18208.149164777456,
+      "p50": 19058.129586853956,
+      "p90": 19908.110008930456
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 19:00:00",
+      "p10": 19652.4116978607,
+      "p50": 20288.50263876519,
+      "p90": 20924.593579669676
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 20:00:00",
+      "p10": 20188.881001889884,
+      "p50": 20720.35638948804,
+      "p90": 21251.831777086194
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 21:00:00",
+      "p10": 20096.263393242603,
+      "p50": 20641.24108824121,
+      "p90": 21186.21878323982
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 22:00:00",
+      "p10": 20540.78832551418,
+      "p50": 21079.417591374055,
+      "p90": 21618.04685723393
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-14 23:00:00",
+      "p10": 20674.65071401461,
+      "p50": 21225.467984328363,
+      "p90": 21776.285254642116
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 00:00:00",
+      "p10": 20498.695567745217,
+      "p50": 21058.04028297258,
+      "p90": 21617.38499819994
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 01:00:00",
+      "p10": 20521.657134287016,
+      "p50": 20839.027524209443,
+      "p90": 21156.39791413187
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 02:00:00",
+      "p10": 20200.809923739944,
+      "p50": 20549.98701177076,
+      "p90": 20899.16409980158
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 03:00:00",
+      "p10": 18793.183555132382,
+      "p50": 19204.218648737617,
+      "p90": 19615.25374234285
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 04:00:00",
+      "p10": 19414.549657828164,
+      "p50": 19866.236568161126,
+      "p90": 20317.92347849409
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 05:00:00",
+      "p10": 17290.69618941399,
+      "p50": 18386.16344077236,
+      "p90": 19481.630692130733
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 06:00:00",
+      "p10": 14316.13678136548,
+      "p50": 15671.81592214558,
+      "p90": 17027.495062925682
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 07:00:00",
+      "p10": 11874.167014320436,
+      "p50": 13100.761187074906,
+      "p90": 14327.355359829377
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 08:00:00",
+      "p10": 10097.665716738862,
+      "p50": 11065.797288081098,
+      "p90": 12033.928859423333
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 09:00:00",
+      "p10": 6216.16771887379,
+      "p50": 6989.085622235252,
+      "p90": 7762.003525596714
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 10:00:00",
+      "p10": 5040.947610135539,
+      "p50": 5785.7039355853785,
+      "p90": 6530.460261035218
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 11:00:00",
+      "p10": 4424.763606295265,
+      "p50": 5204.032317726751,
+      "p90": 5983.301029158237
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 12:00:00",
+      "p10": 3340.3417628530638,
+      "p50": 4181.010635470956,
+      "p90": 5021.679508088849
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 13:00:00",
+      "p10": 6553.40319005546,
+      "p50": 7629.157442491716,
+      "p90": 8704.911694927972
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 14:00:00",
+      "p10": 9060.432579774872,
+      "p50": 10261.725605585763,
+      "p90": 11463.018631396655
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 15:00:00",
+      "p10": 10490.219621059256,
+      "p50": 11773.200459080683,
+      "p90": 13056.18129710211
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 16:00:00",
+      "p10": 13036.971440227513,
+      "p50": 14116.924402079656,
+      "p90": 15196.877363931799
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 17:00:00",
+      "p10": 15861.004778269074,
+      "p50": 16757.82013126399,
+      "p90": 17654.635484258906
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 18:00:00",
+      "p10": 17386.76473549241,
+      "p50": 18143.301091822326,
+      "p90": 18899.837448152244
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 19:00:00",
+      "p10": 18650.44117657038,
+      "p50": 19324.496767191904,
+      "p90": 19998.552357813427
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 20:00:00",
+      "p10": 19144.60753963607,
+      "p50": 19714.726565298824,
+      "p90": 20284.84559096158
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 21:00:00",
+      "p10": 18730.765084417646,
+      "p50": 19320.288208357237,
+      "p90": 19909.811332296827
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 22:00:00",
+      "p10": 19351.474315683463,
+      "p50": 20008.16355790524,
+      "p90": 20664.85280012702
+    },
+    {
+      "model": "era5_quantile_conformal",
+      "timestamp": "2026-09-15 23:00:00",
+      "p10": 19629.48224109298,
+      "p50": 20202.655095568785,
+      "p90": 20775.82795004459
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 00:00:00",
+      "p10": 20209.82465579646,
+      "p50": 21038.12485579646,
+      "p90": 21866.425055796462
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 01:00:00",
+      "p10": 20344.533638271194,
+      "p50": 21172.833838271195,
+      "p90": 22001.134038271197
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 02:00:00",
+      "p10": 20568.71089257894,
+      "p50": 21397.01109257894,
+      "p90": 22225.311292578943
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 03:00:00",
+      "p10": 20121.636627465028,
+      "p50": 20949.93682746503,
+      "p90": 21778.23702746503
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 04:00:00",
+      "p10": 20329.20556228825,
+      "p50": 21157.505762288252,
+      "p90": 21985.805962288254
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 05:00:00",
+      "p10": 19034.636980179068,
+      "p50": 19862.93718017907,
+      "p90": 20691.23738017907
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 06:00:00",
+      "p10": 15513.655223890897,
+      "p50": 16341.955423890897,
+      "p90": 17170.2556238909
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 07:00:00",
+      "p10": 11664.558324868625,
+      "p50": 12492.858524868625,
+      "p90": 13321.158724868625
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 08:00:00",
+      "p10": 8893.390439060262,
+      "p50": 9721.690639060262,
+      "p90": 10549.990839060261
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 09:00:00",
+      "p10": 8814.424459826865,
+      "p50": 9642.724659826865,
+      "p90": 10471.024859826864
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 10:00:00",
+      "p10": 6887.360004112132,
+      "p50": 7715.660204112131,
+      "p90": 8543.960404112131
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 11:00:00",
+      "p10": 6215.405910405891,
+      "p50": 7043.70611040589,
+      "p90": 7872.00631040589
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 12:00:00",
+      "p10": 6338.482559001053,
+      "p50": 7166.782759001053,
+      "p90": 7995.082959001053
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 13:00:00",
+      "p10": 7420.17995097562,
+      "p50": 8248.48015097562,
+      "p90": 9076.78035097562
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 14:00:00",
+      "p10": 8430.06048008386,
+      "p50": 9258.360680083859,
+      "p90": 10086.660880083859
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 15:00:00",
+      "p10": 11699.962684495773,
+      "p50": 12528.262884495773,
+      "p90": 13356.563084495772
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 16:00:00",
+      "p10": 14678.06361287679,
+      "p50": 15506.363812876789,
+      "p90": 16334.664012876789
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 17:00:00",
+      "p10": 16728.70474672821,
+      "p50": 17557.00494672821,
+      "p90": 18385.305146728213
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 18:00:00",
+      "p10": 18255.19356882204,
+      "p50": 19083.49376882204,
+      "p90": 19911.793968822043
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 19:00:00",
+      "p10": 19254.67192165695,
+      "p50": 20082.972121656952,
+      "p90": 20911.272321656954
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 20:00:00",
+      "p10": 19307.87325073109,
+      "p50": 20136.17345073109,
+      "p90": 20964.47365073109
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 21:00:00",
+      "p10": 19786.844244699096,
+      "p50": 20615.144444699097,
+      "p90": 21443.4446446991
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 22:00:00",
+      "p10": 20848.261561452822,
+      "p50": 21676.561761452824,
+      "p90": 22504.861961452825
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-14 23:00:00",
+      "p10": 20434.860408576358,
+      "p50": 21263.16060857636,
+      "p90": 22091.46080857636
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 00:00:00",
+      "p10": 20130.483138148364,
+      "p50": 20958.783338148365,
+      "p90": 21787.083538148367
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 01:00:00",
+      "p10": 19959.749521974805,
+      "p50": 20788.049721974807,
+      "p90": 21616.34992197481
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 02:00:00",
+      "p10": 19649.889607758883,
+      "p50": 20478.189807758885,
+      "p90": 21306.490007758886
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 03:00:00",
+      "p10": 18831.2254823587,
+      "p50": 19659.5256823587,
+      "p90": 20487.825882358702
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 04:00:00",
+      "p10": 19209.667155898325,
+      "p50": 20037.967355898327,
+      "p90": 20866.26755589833
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 05:00:00",
+      "p10": 18245.067767188397,
+      "p50": 19073.3679671884,
+      "p90": 19901.6681671884
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 06:00:00",
+      "p10": 14451.027871292377,
+      "p50": 15279.328071292377,
+      "p90": 16107.628271292377
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 07:00:00",
+      "p10": 11753.392375261581,
+      "p50": 12581.69257526158,
+      "p90": 13409.99277526158
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 08:00:00",
+      "p10": 10026.022670587581,
+      "p50": 10854.32287058758,
+      "p90": 11682.62307058758
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 09:00:00",
+      "p10": 6093.4253599234,
+      "p50": 6921.7255599233995,
+      "p90": 7750.025759923399
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 10:00:00",
+      "p10": 5567.523440598947,
+      "p50": 6395.823640598946,
+      "p90": 7224.123840598946
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 11:00:00",
+      "p10": 3912.8087900260903,
+      "p50": 4741.10899002609,
+      "p90": 5569.40919002609
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 12:00:00",
+      "p10": 3841.7290048974605,
+      "p50": 4670.029204897461,
+      "p90": 5498.32940489746
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 13:00:00",
+      "p10": 6208.8723168732095,
+      "p50": 7037.172516873209,
+      "p90": 7865.472716873209
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 14:00:00",
+      "p10": 8769.007871533826,
+      "p50": 9597.308071533826,
+      "p90": 10425.608271533825
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 15:00:00",
+      "p10": 10277.823117479558,
+      "p50": 11106.123317479558,
+      "p90": 11934.423517479558
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 16:00:00",
+      "p10": 13332.507543848267,
+      "p50": 14160.807743848267,
+      "p90": 14989.107943848267
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 17:00:00",
+      "p10": 14894.614469425469,
+      "p50": 15722.914669425469,
+      "p90": 16551.21486942547
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 18:00:00",
+      "p10": 17204.100709955153,
+      "p50": 18032.400909955155,
+      "p90": 18860.701109955156
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 19:00:00",
+      "p10": 18088.68982945036,
+      "p50": 18916.99002945036,
+      "p90": 19745.290229450362
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 20:00:00",
+      "p10": 18380.679820545105,
+      "p50": 19208.980020545107,
+      "p90": 20037.280220545108
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 21:00:00",
+      "p10": 18072.048828857154,
+      "p50": 18900.349028857156,
+      "p90": 19728.649228857157
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 22:00:00",
+      "p10": 19216.100054624214,
+      "p50": 20044.400254624215,
+      "p90": 20872.700454624217
+    },
+    {
+      "model": "sarima_kalman",
+      "timestamp": "2026-09-15 23:00:00",
+      "p10": 19173.109658229492,
+      "p50": 20001.409858229494,
+      "p90": 20829.710058229495
+    }
+  ],
+  "ramp_events_count": 40,
+  "ramp_events": [
+    {
+      "id": "01M4FB0ABGDKE0F8RJ6VQ00N4W",
+      "severity": "WARNING",
+      "delta_mw": -1415.3495000000003,
+      "start": "2026-09-14 08:00:00.000000",
+      "end": "2026-09-14 09:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227N",
+      "severity": "WARNING",
+      "delta_mw": -1415.3495000000003,
+      "start": "2026-09-14 08:00:00.000000",
+      "end": "2026-09-14 09:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDD",
+      "severity": "WARNING",
+      "delta_mw": -1415.3495000000003,
+      "start": "2026-09-14 08:00:00.000000",
+      "end": "2026-09-14 09:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HG",
+      "severity": "WARNING",
+      "delta_mw": -1415.3495000000003,
+      "start": "2026-09-14 08:00:00.000000",
+      "end": "2026-09-14 09:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABGDKE0F8RJ6VQ00N4X",
+      "severity": "WARNING",
+      "delta_mw": -1147.6400000000003,
+      "start": "2026-09-14 10:00:00.000000",
+      "end": "2026-09-14 11:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227P",
+      "severity": "WARNING",
+      "delta_mw": -1147.6400000000003,
+      "start": "2026-09-14 10:00:00.000000",
+      "end": "2026-09-14 11:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDE",
+      "severity": "WARNING",
+      "delta_mw": -1147.6400000000003,
+      "start": "2026-09-14 10:00:00.000000",
+      "end": "2026-09-14 11:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HH",
+      "severity": "WARNING",
+      "delta_mw": -1147.6400000000003,
+      "start": "2026-09-14 10:00:00.000000",
+      "end": "2026-09-14 11:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABGDKE0F8RJ6VQ00N4Y",
+      "severity": "WARNING",
+      "delta_mw": 1218.2999999999993,
+      "start": "2026-09-14 12:00:00.000000",
+      "end": "2026-09-14 14:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227Q",
+      "severity": "WARNING",
+      "delta_mw": 1218.2999999999993,
+      "start": "2026-09-14 12:00:00.000000",
+      "end": "2026-09-14 14:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDF",
+      "severity": "WARNING",
+      "delta_mw": 1218.2999999999993,
+      "start": "2026-09-14 12:00:00.000000",
+      "end": "2026-09-14 14:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HJ",
+      "severity": "WARNING",
+      "delta_mw": 1218.2999999999993,
+      "start": "2026-09-14 12:00:00.000000",
+      "end": "2026-09-14 14:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABGDKE0F8RJ6VQ00N4Z",
+      "severity": "CRITICAL",
+      "delta_mw": 1879.9570000000022,
+      "start": "2026-09-14 17:00:00.000000",
+      "end": "2026-09-14 18:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227R",
+      "severity": "CRITICAL",
+      "delta_mw": 1879.9570000000022,
+      "start": "2026-09-14 17:00:00.000000",
+      "end": "2026-09-14 18:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDG",
+      "severity": "CRITICAL",
+      "delta_mw": 1879.9570000000022,
+      "start": "2026-09-14 17:00:00.000000",
+      "end": "2026-09-14 18:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HK",
+      "severity": "CRITICAL",
+      "delta_mw": 1879.9570000000022,
+      "start": "2026-09-14 17:00:00.000000",
+      "end": "2026-09-14 18:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABGDKE0F8RJ6VQ00N50",
+      "severity": "WARNING",
+      "delta_mw": 995.7819999999992,
+      "start": "2026-09-14 19:00:00.000000",
+      "end": "2026-09-15 05:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227S",
+      "severity": "WARNING",
+      "delta_mw": 995.7819999999992,
+      "start": "2026-09-14 19:00:00.000000",
+      "end": "2026-09-15 05:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDH",
+      "severity": "WARNING",
+      "delta_mw": 995.7819999999992,
+      "start": "2026-09-14 19:00:00.000000",
+      "end": "2026-09-15 05:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HM",
+      "severity": "WARNING",
+      "delta_mw": 995.7819999999992,
+      "start": "2026-09-14 19:00:00.000000",
+      "end": "2026-09-15 05:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABGDKE0F8RJ6VQ00N51",
+      "severity": "WARNING",
+      "delta_mw": -1348.0239999999994,
+      "start": "2026-09-15 10:00:00.000000",
+      "end": "2026-09-15 11:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227T",
+      "severity": "WARNING",
+      "delta_mw": -1348.0239999999994,
+      "start": "2026-09-15 10:00:00.000000",
+      "end": "2026-09-15 11:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDJ",
+      "severity": "WARNING",
+      "delta_mw": -1348.0239999999994,
+      "start": "2026-09-15 10:00:00.000000",
+      "end": "2026-09-15 11:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HN",
+      "severity": "WARNING",
+      "delta_mw": -1348.0239999999994,
+      "start": "2026-09-15 10:00:00.000000",
+      "end": "2026-09-15 11:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABHGSYRWKWNQ90NZVZF",
+      "severity": "WARNING",
+      "delta_mw": 1142.5320000000002,
+      "start": "2026-09-15 12:00:00.000000",
+      "end": "2026-09-15 13:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227V",
+      "severity": "WARNING",
+      "delta_mw": 1142.5320000000002,
+      "start": "2026-09-15 12:00:00.000000",
+      "end": "2026-09-15 13:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDK",
+      "severity": "WARNING",
+      "delta_mw": 1142.5320000000002,
+      "start": "2026-09-15 12:00:00.000000",
+      "end": "2026-09-15 13:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HP",
+      "severity": "WARNING",
+      "delta_mw": 1142.5320000000002,
+      "start": "2026-09-15 12:00:00.000000",
+      "end": "2026-09-15 13:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABHGSYRWKWNQ90NZVZG",
+      "severity": "WARNING",
+      "delta_mw": 1378.1705000000002,
+      "start": "2026-09-15 14:00:00.000000",
+      "end": "2026-09-15 15:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227W",
+      "severity": "WARNING",
+      "delta_mw": 1378.1705000000002,
+      "start": "2026-09-15 14:00:00.000000",
+      "end": "2026-09-15 15:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDM",
+      "severity": "WARNING",
+      "delta_mw": 1378.1705000000002,
+      "start": "2026-09-15 14:00:00.000000",
+      "end": "2026-09-15 15:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HQ",
+      "severity": "WARNING",
+      "delta_mw": 1378.1705000000002,
+      "start": "2026-09-15 14:00:00.000000",
+      "end": "2026-09-15 15:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABHGSYRWKWNQ90NZVZH",
+      "severity": "CRITICAL",
+      "delta_mw": 1895.0445,
+      "start": "2026-09-15 18:00:00.000000",
+      "end": "2026-09-15 19:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3EFV7XZJ9WYBWC227X",
+      "severity": "CRITICAL",
+      "delta_mw": 1895.0445,
+      "start": "2026-09-15 18:00:00.000000",
+      "end": "2026-09-15 19:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRGFQ130AJ6EF9TPQDN",
+      "severity": "CRITICAL",
+      "delta_mw": 1895.0445,
+      "start": "2026-09-15 18:00:00.000000",
+      "end": "2026-09-15 19:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HR",
+      "severity": "CRITICAL",
+      "delta_mw": 1895.0445,
+      "start": "2026-09-15 18:00:00.000000",
+      "end": "2026-09-15 19:00:00.000000"
+    },
+    {
+      "id": "01M4FB0ABHGSYRWKWNQ90NZVZJ",
+      "severity": "NOMINAL",
+      "delta_mw": -128.10350000000108,
+      "start": "2026-09-15 20:00:00.000000",
+      "end": "2026-09-16 05:00:00.000000"
+    },
+    {
+      "id": "01M4FB7H3F4MCY37DMSW1A4R50",
+      "severity": "NOMINAL",
+      "delta_mw": -128.10350000000108,
+      "start": "2026-09-15 20:00:00.000000",
+      "end": "2026-09-16 05:00:00.000000"
+    },
+    {
+      "id": "01M4FXPTRHPAM887DA469GHMSB",
+      "severity": "NOMINAL",
+      "delta_mw": -128.10350000000108,
+      "start": "2026-09-15 20:00:00.000000",
+      "end": "2026-09-16 05:00:00.000000"
+    },
+    {
+      "id": "01M4G8HKNFPQDSXKN82F3FR3HS",
+      "severity": "NOMINAL",
+      "delta_mw": -128.10350000000108,
+      "start": "2026-09-15 20:00:00.000000",
+      "end": "2026-09-16 05:00:00.000000"
+    }
+  ],
+  "recommendations_count": 10,
+  "recommendations": [
+    {
+      "id": "01M4K4E6SNBJQCH8RMYMW66SVH",
+      "asset": "BESS Registro",
+      "action": "CHARGE",
+      "mw": 30.0,
+      "time_min": 1.0,
+      "cost": 450.0,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6SPFMWN1ZRYT7Q445DS",
+      "asset": "UHE Xing\u00f3",
+      "action": "RAMP_DOWN",
+      "mw": 792.9045000000006,
+      "time_min": 5.0,
+      "cost": 35680.70250000003,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6T6FTGF1VQCPAKA8CH9",
+      "asset": "BESS Registro",
+      "action": "CHARGE",
+      "mw": 30.0,
+      "time_min": 1.0,
+      "cost": 450.0,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6T6FTGF1VQCPAKA8CHA",
+      "asset": "UHE Xing\u00f3",
+      "action": "RAMP_DOWN",
+      "mw": 792.9045000000006,
+      "time_min": 5.0,
+      "cost": 35680.70250000003,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6TKFHAC7TRFW03F96DD",
+      "asset": "BESS Registro",
+      "action": "CHARGE",
+      "mw": 30.0,
+      "time_min": 1.0,
+      "cost": 450.0,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6TKFHAC7TRFW03F96DE",
+      "asset": "UHE Xing\u00f3",
+      "action": "RAMP_DOWN",
+      "mw": 792.9045000000006,
+      "time_min": 5.0,
+      "cost": 35680.70250000003,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6V0TF8H49BZGKVB66VV",
+      "asset": "BESS Registro",
+      "action": "CHARGE",
+      "mw": 30.0,
+      "time_min": 1.0,
+      "cost": 450.0,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6V1Y43QPS8PD1YB3B1H",
+      "asset": "UHE Xing\u00f3",
+      "action": "RAMP_DOWN",
+      "mw": 792.9045000000006,
+      "time_min": 5.0,
+      "cost": 35680.70250000003,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6VG62QN522AFDBGTQZN",
+      "asset": "BESS Registro",
+      "action": "CHARGE",
+      "mw": 30.0,
+      "time_min": 1.0,
+      "cost": 450.0,
+      "conf": 0.85,
+      "status": "pending"
+    },
+    {
+      "id": "01M4K4E6VHRT2426495HXCD708",
+      "asset": "UHE Xing\u00f3",
+      "action": "RAMP_DOWN",
+      "mw": 1500.0,
+      "time_min": 5.0,
+      "cost": 67500.0,
+      "conf": 0.85,
+      "status": "pending"
+    }
+  ],
+  "mpc_recommendations_count": 24,
+  "mpc_recommendations": [
+    {
+      "id": "01M54K00000XYZABCDEF12345",
+      "timestamp": "2026-09-14T00:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 828.56,
+      "grid": 3050.02,
+      "cost": 1914.24,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00001XYZABCDEF12345",
+      "timestamp": "2026-09-14T01:00:00",
+      "b_chg": 1334.82,
+      "b_dis": 0.0,
+      "hydro": 869.32,
+      "grid": 4353.4,
+      "cost": 2642.75,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00002XYZABCDEF12345",
+      "timestamp": "2026-09-14T02:00:00",
+      "b_chg": 1130.41,
+      "b_dis": 0.0,
+      "hydro": 737.21,
+      "grid": 3059.59,
+      "cost": 1893.41,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00003XYZABCDEF12345",
+      "timestamp": "2026-09-14T03:00:00",
+      "b_chg": 1758.03,
+      "b_dis": 0.0,
+      "hydro": 571.15,
+      "grid": 3397.68,
+      "cost": 2031.91,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00004XYZABCDEF12345",
+      "timestamp": "2026-09-14T04:00:00",
+      "b_chg": 1817.41,
+      "b_dis": 0.0,
+      "hydro": 652.59,
+      "grid": 4178.53,
+      "cost": 2484.65,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00005XYZABCDEF12345",
+      "timestamp": "2026-09-14T05:00:00",
+      "b_chg": 1009.75,
+      "b_dis": 0.0,
+      "hydro": 898.44,
+      "grid": 4396.28,
+      "cost": 2674.65,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00006XYZABCDEF12345",
+      "timestamp": "2026-09-14T06:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 625.3,
+      "grid": 4914.43,
+      "cost": 2881.59,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00007XYZABCDEF12345",
+      "timestamp": "2026-09-14T07:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 598.95,
+      "grid": 3193.43,
+      "cost": 1927.52,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00008XYZABCDEF12345",
+      "timestamp": "2026-09-14T08:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 898.99,
+      "grid": 4459.46,
+      "cost": 2709.56,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00009XYZABCDEF12345",
+      "timestamp": "2026-09-14T09:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 718.98,
+      "grid": 4104.08,
+      "cost": 2462.67,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00010XYZABCDEF12345",
+      "timestamp": "2026-09-14T10:00:00",
+      "b_chg": 2292.56,
+      "b_dis": 0.0,
+      "hydro": 802.49,
+      "grid": 4409.14,
+      "cost": 2654.31,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00011XYZABCDEF12345",
+      "timestamp": "2026-09-14T11:00:00",
+      "b_chg": 1434.08,
+      "b_dis": 0.0,
+      "hydro": 593.51,
+      "grid": 3465.58,
+      "cost": 2075.65,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00012XYZABCDEF12345",
+      "timestamp": "2026-09-14T12:00:00",
+      "b_chg": 1953.53,
+      "b_dis": 0.0,
+      "hydro": 713.23,
+      "grid": 3740.36,
+      "cost": 2260.98,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00013XYZABCDEF12345",
+      "timestamp": "2026-09-14T13:00:00",
+      "b_chg": 2404.98,
+      "b_dis": 0.0,
+      "hydro": 832.17,
+      "grid": 4218.26,
+      "cost": 2557.81,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00014XYZABCDEF12345",
+      "timestamp": "2026-09-14T14:00:00",
+      "b_chg": 1245.1,
+      "b_dis": 0.0,
+      "hydro": 719.37,
+      "grid": 4979.05,
+      "cost": 2944.01,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00015XYZABCDEF12345",
+      "timestamp": "2026-09-14T15:00:00",
+      "b_chg": 2026.92,
+      "b_dis": 0.0,
+      "hydro": 914.0,
+      "grid": 4552.0,
+      "cost": 2764.74,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00016XYZABCDEF12345",
+      "timestamp": "2026-09-14T16:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 692.49,
+      "grid": 3535.48,
+      "cost": 2142.37,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00017XYZABCDEF12345",
+      "timestamp": "2026-09-14T17:00:00",
+      "b_chg": 0.0,
+      "b_dis": 1376.37,
+      "hydro": 972.16,
+      "grid": 3483.16,
+      "cost": 3586.76,
+      "savings": 1090.08
+    },
+    {
+      "id": "01M54K00018XYZABCDEF12345",
+      "timestamp": "2026-09-14T18:00:00",
+      "b_chg": 0.0,
+      "b_dis": 2417.7,
+      "hydro": 1268.33,
+      "grid": 2369.94,
+      "cost": 3798.8,
+      "savings": 1914.82
+    },
+    {
+      "id": "01M54K00019XYZABCDEF12345",
+      "timestamp": "2026-09-14T19:00:00",
+      "b_chg": 0.0,
+      "b_dis": 2025.48,
+      "hydro": 1447.37,
+      "grid": 3346.73,
+      "cost": 5266.3,
+      "savings": 1604.18
+    },
+    {
+      "id": "01M54K00020XYZABCDEF12345",
+      "timestamp": "2026-09-14T20:00:00",
+      "b_chg": 0.0,
+      "b_dis": 1938.64,
+      "hydro": 1678.62,
+      "grid": 2764.29,
+      "cost": 4487.83,
+      "savings": 1535.4
+    },
+    {
+      "id": "01M54K00021XYZABCDEF12345",
+      "timestamp": "2026-09-14T21:00:00",
+      "b_chg": 0.0,
+      "b_dis": 547.12,
+      "hydro": 886.05,
+      "grid": 3441.17,
+      "cost": 3522.27,
+      "savings": 433.32
+    },
+    {
+      "id": "01M54K00022XYZABCDEF12345",
+      "timestamp": "2026-09-14T22:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 737.31,
+      "grid": 3127.06,
+      "cost": 1930.54,
+      "savings": 0.0
+    },
+    {
+      "id": "01M54K00023XYZABCDEF12345",
+      "timestamp": "2026-09-14T23:00:00",
+      "b_chg": 0.0,
+      "b_dis": 0.0,
+      "hydro": 978.37,
+      "grid": 4058.23,
+      "cost": 2511.56,
+      "savings": 0.0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "threshold_mw": 2000.0,
+  "real_events": 300,
+  "prev_events": 364,
+  "metrics": {
+    "POD": 0.93,
+    "FAR": 0.23351648351648352,
+    "CSI": 0.7246753246753247,
+    "FBIAS": 1.2133333333333334,
+    "TP": 279,
+    "FP": 85,
+    "FN": 21,
+    "SR": 0.7664835164835165
+  },
+  "note": "POD/SR/CSI/FBIAS são métricas de contingência padrão da literatura (FBIAS = Nf/No = POD/SR). O 'ramp score' wavelet de Gallego é função de intensidade, não métrica de acerto — não reportado como score."
+}

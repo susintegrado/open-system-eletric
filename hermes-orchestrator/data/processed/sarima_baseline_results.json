@@ -1,0 +1,16 @@
+{
+  "model": "SARIMA(1, 0, 1) seasonal(0, 1, 1, 24) (janela 15m)",
+  "fit_window": "2025-01-01 00:00:00 a 2026-03-31 23:00:00 (10886 obs)",
+  "n_holdout": 4390,
+  "split_te": "2026-04-01",
+  "mae_mwmed": 474.1689106276566,
+  "rmse_mwmed": 646.1039285526812,
+  "persistence_mae_mwmed": 1038.7050596810934,
+  "persistence_rmse_mwmed": 1409.7270645162553,
+  "reduction_vs_persistence_mae_pct": 54.3,
+  "reduction_vs_persistence_rmse_pct": 54.2,
+  "lightgbm_q50_mae_mwmed_reported": 490.8,
+  "sarima_vs_lightgbm_mae_ratio": 0.97,
+  "fit_seconds": 227.1,
+  "aic": 171942.01317366242
+}

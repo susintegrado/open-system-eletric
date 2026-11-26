@@ -1,0 +1,24 @@
+{
+  "source": "ONS Dados Abertos, intercambio-internacional",
+  "dataset_url": "https://dados.ons.org.br/dataset/intercambio-internacional",
+  "retrieval_scope": "2023-2026",
+  "retrieved_at": "2026-10-11T01:28:39.811214Z",
+  "files": [
+    {
+      "file": "INTERCAMBIO_INTERNACIONAL_2023.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_internacional_ho/INTERCAMBIO_INTERNACIONAL_2023.parquet"
+    },
+    {
+      "file": "INTERCAMBIO_INTERNACIONAL_2024.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_internacional_ho/INTERCAMBIO_INTERNACIONAL_2024.parquet"
+    },
+    {
+      "file": "INTERCAMBIO_INTERNACIONAL_2025.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_internacional_ho/INTERCAMBIO_INTERNACIONAL_2025.parquet"
+    },
+    {
+      "file": "INTERCAMBIO_INTERNACIONAL_2026.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/intercambio_internacional_ho/INTERCAMBIO_INTERNACIONAL_2026.parquet"
+    }
+  ]
+}

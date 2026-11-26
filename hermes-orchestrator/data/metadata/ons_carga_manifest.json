@@ -1,0 +1,32 @@
+{
+  "source": "ONS Dados Abertos, curva-carga",
+  "dataset_url": "https://dados.ons.org.br/dataset/curva-carga",
+  "retrieval_scope": "2023-2026",
+  "retrieved_at": "2026-10-11T01:27:51.749308Z",
+  "files": [
+    {
+      "file": "CURVA_CARGA_2023.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/curva-carga-ho/CURVA_CARGA_2023.parquet",
+      "bytes": 492541,
+      "sha256": "d6f60c6c7b9df1440f2e1077ad9b171831f9bfd2bb3f95ed3d8c2c6881460e94"
+    },
+    {
+      "file": "CURVA_CARGA_2024.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/curva-carga-ho/CURVA_CARGA_2024.parquet",
+      "bytes": 489394,
+      "sha256": "aa1a74db69e3639160604105a8fb28b483571fa6aec1324963a8adafb285fdb2"
+    },
+    {
+      "file": "CURVA_CARGA_2025.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/curva-carga-ho/CURVA_CARGA_2025.parquet",
+      "bytes": 383346,
+      "sha256": "e317f4c1a4b82f04b62546702301ce35b91cf483a61ae29125d19af8b0240583"
+    },
+    {
+      "file": "CURVA_CARGA_2026.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/curva-carga-ho/CURVA_CARGA_2026.parquet",
+      "bytes": 311470,
+      "sha256": "83465ce8a45f6635d54f5bf2f17ab517312eba467b81be1ffa8d05459aaf891d"
+    }
+  ]
+}

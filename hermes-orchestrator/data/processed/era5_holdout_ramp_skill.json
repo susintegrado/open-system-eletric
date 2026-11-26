@@ -1,0 +1,19 @@
+{
+  "threshold_mw": 2000.0,
+  "janela_rampa_h": 3,
+  "n_janelas_rampa_h": 2060,
+  "n_rampas_reais": 300,
+  "n_rampas_previstas": 364,
+  "n_pareadas": 279,
+  "ss_ramp_nmae": 0.5971,
+  "ss_ramp_rmse": 0.5596,
+  "nmae_modelo_norm": 0.0305,
+  "nmae_persistencia_norm": 0.0758,
+  "mae_modelo_mw": 610.9,
+  "mae_persistencia_mw": 1516.15,
+  "rmse_modelo_mw": 825.98,
+  "rmse_persistencia_mw": 1875.51,
+  "corr_amplitude": 0.8228,
+  "bias_amplitude_mw": -209.6,
+  "erro_rel_amplitude": 0.0056
+}

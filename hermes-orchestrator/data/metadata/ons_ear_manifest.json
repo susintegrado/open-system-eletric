@@ -1,0 +1,24 @@
+{
+  "source": "ONS Dados Abertos, ear-diario-por-subsistema",
+  "dataset_url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+  "retrieval_scope": "2023-2026",
+  "retrieved_at": "2026-10-11T01:28:36.093936Z",
+  "files": [
+    {
+      "file": "EAR_DIARIO_SUBSISTEMA_2023.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ear_subsistema_di/EAR_DIARIO_SUBSISTEMA_2023.parquet"
+    },
+    {
+      "file": "EAR_DIARIO_SUBSISTEMA_2024.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ear_subsistema_di/EAR_DIARIO_SUBSISTEMA_2024.parquet"
+    },
+    {
+      "file": "EAR_DIARIO_SUBSISTEMA_2025.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ear_subsistema_di/EAR_DIARIO_SUBSISTEMA_2025.parquet"
+    },
+    {
+      "file": "EAR_DIARIO_SUBSISTEMA_2026.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ear_subsistema_di/EAR_DIARIO_SUBSISTEMA_2026.parquet"
+    }
+  ]
+}

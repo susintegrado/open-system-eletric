@@ -1,0 +1,166 @@
+[project]
+name = "hermes-orchestrator"
+version = "0.1.0"
+description = "Hermes Multi-Agent Orchestrator for ONS-SIN Ramp Forecasting"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = {text = "MIT"}
+authors = [
+    {name = "Hermes Agent", email = "hermes@nousresearch.com"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.5.0",
+    "sqlalchemy>=2.0.30",
+    "alembic>=1.13.0",
+    "aiosqlite>=0.20.0",
+    "asyncpg>=0.29.0",
+    "apscheduler>=3.10.4",
+    "mcp>=1.0.0",
+    "mcp[cli]>=1.0.0",
+    "onnxruntime-gpu>=1.18.0",
+    "lightgbm>=4.3.0",
+    "scikit-learn>=1.5.0",
+    "joblib>=1.4.0",
+    "pypsa>=0.30.0",
+    "pvlib>=0.10.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "pyarrow>=16.0.0",
+    "geopandas>=0.14.0",
+    "shapely>=2.0.0",
+    "pyproj>=3.6.0",
+    "cdsapi>=0.7.0",
+    "xarray>=2024.5.0",
+    "netCDF4>=1.6.0",
+    "highspy>=1.6.0",
+    "structlog>=24.1.0",
+    "opentelemetry-api>=1.25.0",
+    "opentelemetry-sdk>=1.25.0",
+    "opentelemetry-instrumentation-fastapi>=0.47.0",
+    "opentelemetry-instrumentation-sqlalchemy>=0.47.0",
+    "prometheus-client>=0.19.0",
+    "python-ulid>=2.3.0",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.28.0",
+    "tenacity>=8.5.0",
+    "watchfiles>=0.22.0",
+    "python-multipart>=0.0.9",
+    "pyyaml>=6.0.0",
+    "tqdm>=4.66.0",
+    "passlib[bcrypt]>=1.7.4",
+    "python-jose[cryptography]>=3.3.0",
+    "email-validator>=2.3.0",
+    "statsmodels>=0.15.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=5.0.0",
+    "pytest-mock>=3.14.0",
+    "ruff>=0.6.0",
+    "mypy>=1.11.0",
+    "pre-commit>=3.8.0",
+    "playwright>=1.48.0",
+    "ipykernel>=6.29.0",
+    "jupyter>=1.0.0",
+]
+docs = [
+    "mkdocs>=1.6.0",
+    "mkdocs-material>=9.5.0",
+    "mkdocstrings[python]>=0.25.0",
+]
+ml = [
+    "mlflow>=2.16.0",
+    "wandb>=0.17.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=5.0.0",
+    "pytest-mock>=3.14.0",
+    "ruff>=0.6.0",
+    "mypy>=1.11.0",
+    "pre-commit>=3.8.0",
+    "playwright>=1.48.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = ["E", "F", "I", "N", "W", "UP", "B", "C4", "SIM", "T20"]
+ignore = ["S101", "S106", "B008"]
+per-file-ignores = ["tests/*:S101,S106"]
+
+[tool.ruff.format]
+quote-style = "single"
+indent-style = "space"
+skip-magic-trailing-comma = true
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+disallow_untyped_decorators = true
+no_implicit_optional = true
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_no_return = true
+show_error_codes = true
+pretty = true
+namespace_packages = true
+explicit_package_bases = true
+follow_imports = "normal"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers --strict-config"
+markers = [
+    "unit: Unit tests",
+    "integration: Integration tests",
+    "slow: Slow tests",
+    "ml: ML model tests",
+    "api: API tests",
+]
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["tests/*", "alembic/*"]
+branch = true
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:",
+]
+
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"

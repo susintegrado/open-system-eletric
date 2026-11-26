@@ -1,0 +1,30 @@
+{
+  "rows": 32821,
+  "start": "2023-01-01 00:00:00",
+  "end": "2026-09-30 22:00:00",
+  "split_date": "2026-05-01 00:00:00",
+  "train_rows": 29150,
+  "test_rows": 3671,
+  "corr_ws100m": 0.5941,
+  "corr_ws_hub": 0.5941,
+  "era5_meteo_features": [
+    "ws_100m",
+    "wd_100m",
+    "ws_10m",
+    "wd_10m",
+    "ws_hub",
+    "ghi",
+    "t2m",
+    "ghi_solar_ne",
+    "ghi_eol"
+  ],
+  "land_features": [
+    "land_t2m_month",
+    "land_ws10_month",
+    "land_t2m_anomaly",
+    "land_ws10_anomaly",
+    "land_clim_t2m",
+    "land_clim_ws10"
+  ],
+  "land_clim_version": "era5-land-monthly-2021-2026-clim"
+}

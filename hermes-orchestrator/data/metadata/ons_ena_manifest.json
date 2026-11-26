@@ -1,0 +1,24 @@
+{
+  "source": "ONS Dados Abertos, ena-diario-por-subsistema",
+  "dataset_url": "https://dados.ons.org.br/dataset/ena-diario-por-subsistema",
+  "retrieval_scope": "2023-2026",
+  "retrieved_at": "2026-10-11T01:28:37.563982Z",
+  "files": [
+    {
+      "file": "ENA_DIARIO_SUBSISTEMA_2023.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ena_subsistema_di/ENA_DIARIO_SUBSISTEMA_2023.parquet"
+    },
+    {
+      "file": "ENA_DIARIO_SUBSISTEMA_2024.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ena_subsistema_di/ENA_DIARIO_SUBSISTEMA_2024.parquet"
+    },
+    {
+      "file": "ENA_DIARIO_SUBSISTEMA_2025.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ena_subsistema_di/ENA_DIARIO_SUBSISTEMA_2025.parquet"
+    },
+    {
+      "file": "ENA_DIARIO_SUBSISTEMA_2026.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ena_subsistema_di/ENA_DIARIO_SUBSISTEMA_2026.parquet"
+    }
+  ]
+}

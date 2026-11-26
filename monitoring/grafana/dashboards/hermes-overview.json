@@ -1,0 +1,227 @@
+{
+  "dashboard": null,
+  "folderId": 0,
+  "folderTitle": "Hermes Orchestrator",
+  "dashboard": {
+    "title": "Hermes Orchestrator - Overview",
+    "uid": "hermes-overview",
+    "tags": ["hermes", "overview", "energy"],
+    "timezone": "browser",
+    "schemaVersion": 38,
+    "version": 1,
+    "refresh": "30s",
+    "panels": [
+      {
+        "id": 1,
+        "title": "System Health",
+        "type": "stat",
+        "gridPos": {"x": 0, "y": 0, "w": 6, "h": 4},
+        "targets": [
+          {
+            "expr": "up{job=\"hermes-backend\"}",
+            "legendFormat": "Backend",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {"mode": "thresholds"},
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"color": "red", "value": null},
+                {"color": "green", "value": 1}
+              ]
+            },
+            "unit": "short"
+          }
+        }
+      },
+      {
+        "id": 2,
+        "title": "API Latency (p95)",
+        "type": "graph",
+        "gridPos": {"x": 6, "y": 0, "w": 12, "h": 8},
+        "targets": [
+          {
+            "expr": "histogram_quantile(0.95, rate(http_request_duration_seconds_bucket{job=\"hermes-backend\"}[5m]))",
+            "legendFormat": "p95",
+            "refId": "A"
+          },
+          {
+            "expr": "histogram_quantile(0.50, rate(http_request_duration_seconds_bucket{job=\"hermes-backend\"}[5m]))",
+            "legendFormat": "p50",
+            "refId": "B"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Request Rate",
+        "type": "graph",
+        "gridPos": {"x": 18, "y": 0, "w": 6, "h": 4},
+        "targets": [
+          {
+            "expr": "rate(http_requests_total{job=\"hermes-backend\"}[5m])",
+            "legendFormat": "req/s",
+            "refId": "A"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Active WebSocket Connections",
+        "type": "stat",
+        "gridPos": {"x": 12, "y": 0, "w": 6, "h": 4},
+        "targets": [
+          {
+            "expr": "websocket_connections_active",
+            "refId": "A"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Generation Observations - NE Wind",
+        "type": "graph",
+        "gridPos": {"x": 0, "y": 4, "w": 24, "h": 8},
+        "targets": [
+          {
+            "expr": "generation_observed_mwmed{subsystem=\"NE\"}",
+            "legendFormat": "Observed MW",
+            "refId": "A"
+          },
+          {
+            "expr": "forecast_p50_mw{subsystem=\"NE\", model=\"lightgbm_quantile\"}",
+            "legendFormat": "Forecast P50",
+            "refId": "B"
+          },
+          {
+            "expr": "forecast_p10_mw{subsystem=\"NE\"}",
+            "legendFormat": "Forecast P10",
+            "refId": "C"
+          },
+          {
+            "expr": "forecast_p90_mw{subsystem=\"NE\"}",
+            "legendFormat": "Forecast P90",
+            "refId": "D"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Ramp Events - Last 24h",
+        "type": "table",
+        "gridPos": {"x": 0, "y": 12, "w": 12, "h": 8},
+        "targets": [
+          {
+            "expr": "ramp_events_count",
+            "format": "table",
+            "refId": "A"
+          }
+        ],
+        "transformations": [
+          {
+            "type": "organize",
+            "options": {
+              "excludeByName": {
+                "Time": true,
+                "__name__": true
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Forecast Accuracy (P50) - 24h Rolling",
+        "type": "graph",
+        "gridPos": {"x": 12, "y": 12, "w": 12, "h": 8},
+        "targets": [
+          {
+            "expr": "avg_over_time((forecast_p50_mw - generation_observed_mwmed)^2[24h:])",
+            "legendFormat": "MSE 24h",
+            "refId": "A"
+          },
+          {
+            "expr": "sqrt(avg_over_time((forecast_p50_mw - generation_observed_mwmed)^2[24h:]))",
+            "legendFormat": "RMSE 24h",
+            "refId": "B"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Ramp Events - 24h",
+        "type": "graph",
+        "gridPos": {"x": 0, "y": 20, "w": 12, "h": 8},
+        "targets": [
+          {
+            "expr": "rate(ramp_events_total[1h])",
+            "legendFormat": "Ramps/hour",
+            "refId": "A"
+          },
+          {
+            "expr": "ramp_events_total",
+            "legendFormat": "Cumulative",
+            "refId": "B"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Model Performance Comparison",
+        "type": "bargauge",
+        "gridPos": {"x": 12, "y": 20, "w": 12, "h": 8},
+        "targets": [
+          {
+            "expr": "model_mae{model=\"lightgbm_q50\"}",
+            "legendFormat": "LightGBM",
+            "refId": "A"
+          },
+          {
+            "expr": "model_mae{model=\"persistence\"}",
+            "legendFormat": "Persistence",
+            "refId": "B"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Database Connections",
+        "type": "stat",
+        "gridPos": {"x": 18, "y": 0, "w": 6, "h": 4},
+        "targets": [
+          {
+            "expr": "pg_stat_database_numbackends{datname=\"hermes\"}",
+            "refId": "A"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Queue Depth",
+        "type": "graph",
+        "gridPos": {"x": 0, "y": 28, "w": 24, "h": 6},
+        "targets": [
+          {
+            "expr": "queue_jobs_pending",
+            "legendFormat": "Pending",
+            "refId": "A"
+          },
+          {
+            "expr": "queue_jobs_running",
+            "legendFormat": "Running",
+            "refId": "B"
+          },
+          {
+            "expr": "queue_jobs_failed",
+            "legendFormat": "Failed",
+            "refId": "C"
+          }
+        ]
+      }
+    ]
+  },
+  "overwrite": true
+}

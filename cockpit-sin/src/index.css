@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+/* ============================================================
+ * Cockpit ONS-SIN — Global Styles
+ * Design System v2.0 — Paleta ISA-101 / WCAG AA
+ * ============================================================ */
+
+@theme {
+  /* ===== SUPERFÍCIES (escala de profundidade) ===== */
+  --color-bg-canvas:      #0B1220;  /* fundo raiz da aplicação */
+  --color-bg-surface:     #121B2D;  /* Header, Sidebar, containers principais */
+  --color-bg-raised:      #1A2539;  /* Cards, painéis, inputs, item ativo */
+  --color-bg-hover:       #233149;  /* Hover sobre raised (visível: 1.18:1) */
+  --color-bg-active:      #2A3A52;  /* Item ativo/pressed */
+
+  /* ===== BORDAS ===== */
+  --color-border-subtle:  #26334A;  /* Divisores internos */
+  --color-border-default: #34435E;  /* Contorno de cards */
+  --color-border-input:   #5A6A85;  /* Inputs, controles (3.1–3.4:1 ✅) */
+  --color-border-strong:  #4A5D7A;  /* Foco, item ativo */
+
+  /* ===== TEXTO (WCAG AA ✅) ===== */
+  --color-text-primary:   #F1F5F9;  /* 17.1:1 canvas, 15.7:1 surface, 14.0:1 raised */
+  --color-text-secondary: #B6C2D3;  /* 10.4:1 canvas, 9.5:1 surface, 8.5:1 raised */
+  --color-text-tertiary:  #8D9BB0;  /* 6.6:1 canvas ✅ — substitui muted */
+  --color-text-inverse:   #0A0E17;  /* Texto sobre cores semânticas */
+
+  /* ===== SEMÂNTICAS (uso restrito: alertas, rampas, falhas) ===== */
+  --color-semantic-critical: #F87171;  /* Rampa DOWN crítica, ERAC disparado, blackout — 5.55:1 sobre raised ✅ */
+  --color-semantic-warning:  #FBBF24;  /* Rampa UP warning, curtailment, latência — 9.20:1 ✅ */
+  --color-semantic-nominal:  #34D399;  /* Operação normal, reserva disponível, OK — 7.99:1 ✅ */
+  --color-semantic-info:     #7DD3FC;  /* Info pipeline, status Hermes OK, frequência — 9.21:1 ✅ */
+
+  /* ===== SUBSISTEMAS (Proposta A — NE magenta) ===== */
+  --color-sub-se-co: #60A5FA;  /* SE/CO — Azul claro (distinto de info) */
+  --color-sub-ne:    #F0ABFC;  /* NE — Magenta (elimina confusão com warning) */
+  --color-sub-s:     #A78BFA;  /* Sul — Violeta */
+  --color-sub-n:     #2DD4BF;  /* Norte — Turquesa */
+
+  /* ===== MARCA / INTERAÇÃO (nova) ===== */
+  --color-accent:        #7B93FF;  /* Índigo SIN — item ativo, botão primário, foco, links, logo */
+  --color-accent-hover:  #93A8FF;
+  --color-accent-ring:   rgba(123, 147, 255, 0.4);
+
+  /* ===== ESTADOS INTERATIVOS ===== */
+  --color-focus:        var(--color-accent);
+  --color-focus-ring:   rgba(123, 147, 255, 0.4);
+  --color-disabled:     #4A5D7A;
+  --color-disabled-bg:  #1A2539;
+
+  /* ===== OVERLAYS / SLIDE-IN ===== */
+  --color-overlay-backdrop: rgba(11, 18, 32, 0.7);
+  --color-overlay-panel:    #121B2D;
+
+  /* ===== FONTES ===== */
+  --font-ui:        "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono:      "JetBrains Mono", "Fira Code", "Consolas", monospace;
+  --font-display:   "Inter", system-ui, -apple-system, sans-serif;
+
+  /* ===== ESCALA DE ESPAÇAMENTO (base-4) ===== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-8: 48px;
+  --space-10: 64px;
+  --space-12: 96px;
+
+  /* ===== RAIOS DE BORDA ===== */
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ===== SOMBRAS ===== */
+  --shadow-sm:  0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md:  0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  --shadow-lg:  0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -4px rgba(0, 0, 0, 0.3);
+  --shadow-xl:  0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.4);
+  --shadow-focus:      0 0 0 2px rgba(123, 147, 255, 0.4);
+  --shadow-slidein:    0 -4px 20px -4px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--color-border-default);
+
+  /* ===== Z-INDEX ===== */
+  --z-header:    100;
+  --z-sidebar:   80;
+  --z-main:      10;
+  --z-slidein:   200;
+  --z-modal:     300;
+  --z-tooltip:   400;
+  --z-toast:     500;
+
+  /* ===== DIMENSÕES DE LAYOUT ===== */
+  --header-height:     48px;
+  --kpi-bar-height:    64px;
+  --sidebar-collapsed: 56px;
+  --sidebar-expanded:  240px;
+  --slidein-width:     380px;
+  --time-slider-height: 40px;
+
+  /* ===== ANIMAÇÃO ===== */
+  --duration-fast:   80ms;
+  --duration-normal: 150ms;
+  --duration-slow:   300ms;
+  --easing-standard:      cubic-bezier(0.2, 0, 0, 1);
+  --easing-accelerate:    cubic-bezier(0.4, 0, 1, 1);
+  --easing-decelerate:    cubic-bezier(0, 0, 0.2, 1);
+  --easing-spring:        cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ===== ROOT VARIABLES (runtime access) ===== */
+:root {
+  --header-height:      48px;
+  --kpi-bar-height:     64px;
+  --sidebar-collapsed:  56px;
+  --sidebar-expanded:   240px;
+  --slidein-width:      380px;
+  --time-slider-height: 40px;
+
+  --color-bg-primary:   #0B1220;
+  --color-bg-secondary: #121B2D;
+  --color-bg-card:      #1A2539;
+  --color-bg-canvas:    #0B1220;
+  --color-bg-surface:   #121B2D;
+  --color-bg-raised:    #1A2539;
+  --color-bg-hover:     #233149;
+  --color-bg-active:    #2A3A52;
+
+  --color-border:        #34435E;
+  --color-border-subtle: #26334A;
+  --color-border-default:#34435E;
+  --color-border-input:  #5A6A85;
+  --color-border-strong: #4A5D7A;
+
+  --color-text-primary:   #F1F5F9;
+  --color-text-secondary: #B6C2D3;
+  --color-text-muted:     #8D9BB0;
+  --color-text-tertiary:  #8D9BB0;
+  --color-text-inverse:   #0A0E17;
+
+  --color-semantic-critical: #F87171;
+  --color-semantic-warning:  #FBBF24;
+  --color-semantic-nominal:  #34D399;
+  --color-semantic-info:     #7DD3FC;
+
+  --color-sub-se-co: #60A5FA;
+  --color-sub-ne:    #F0ABFC;
+  --color-sub-s:     #A78BFA;
+  --color-sub-n:     #2DD4BF;
+
+  --color-accent:       #7B93FF;
+  --color-accent-hover: #93A8FF;
+  --color-accent-ring:  rgba(123, 147, 255, 0.4);
+}
+
+/* ===== BASE ===== */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-ui);
+  background: var(--color-bg-canvas);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== SCROLLBAR ===== */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-default) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--color-border-default);
+  border-radius: var(--radius-full);
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-input);
+}
+
+/* ===== SELECTION ===== */
+::selection {
+  background: var(--color-accent-ring);
+  color: var(--color-text-primary);
+}
+
+/* ===== FOCUS VISIBLE ===== */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+  border-color: var(--color-focus);
+}
+
+/* ===== UTILITY CLASSES ===== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.text-balance {
+  text-wrap: balance;
+}

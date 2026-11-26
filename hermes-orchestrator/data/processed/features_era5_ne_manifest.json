@@ -1,0 +1,19 @@
+{
+  "processed_files": [
+    "era5_hourly_2023_01to03_NE.nc",
+    "era5_hourly_2023_04to06_NE.nc",
+    "era5_hourly_2023_07to09_NE.nc",
+    "era5_hourly_2023_10to12_NE.nc",
+    "era5_hourly_2024_01to03_NE.nc",
+    "era5_hourly_2024_04to06_NE.nc",
+    "era5_hourly_2024_07to09_NE.nc",
+    "era5_hourly_2024_10to12_NE.nc",
+    "era5_hourly_2025_01to03_NE.nc",
+    "era5_hourly_2025_04to06_NE.nc",
+    "era5_hourly_2025_07to09_NE.nc",
+    "era5_hourly_2025_10to12_NE.nc",
+    "era5_hourly_2026_01to03_NE.nc",
+    "era5_hourly_2026_04to06_NE.nc",
+    "era5_hourly_2026_07to09_NE.nc"
+  ]
+}

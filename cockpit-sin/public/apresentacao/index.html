@@ -1,0 +1,2671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meios Energéticos (10 min) — A Curva do Pato no SIN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #ffffff;
+      --bg-surface: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-card-muted: #f1f5f9;
+      --border-subtle: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --accent-cyan: #0284c7;
+      --accent-sky: #0ea5e9;
+      --accent-amber: #ea580c;
+      --accent-gold: #f59e0b;
+      --accent-emerald: #059669;
+      --accent-mint: #10b981;
+      --accent-purple: #7c3aed;
+      --accent-rose: #e11d48;
+
+      --text-main: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+      user-select: none;
+    }
+
+    /* Vibrant Light Ambient Background */
+    .ambient-glow {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(14, 165, 233, 0.10) 0%, transparent 42%),
+        radial-gradient(circle at 88% 15%, rgba(245, 158, 11, 0.10) 0%, transparent 38%),
+        radial-gradient(circle at 82% 86%, rgba(16, 185, 129, 0.10) 0%, transparent 42%),
+        radial-gradient(circle at 18% 85%, rgba(124, 58, 237, 0.08) 0%, transparent 38%);
+      animation: ambientShift 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes ambientShift {
+      0% { transform: scale(1) translate(0, 0); }
+      50% { transform: scale(1.04) translate(-10px, 8px); }
+      100% { transform: scale(1) translate(10px, -8px); }
+    }
+
+    /* Top Bar */
+    .top-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 54px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      z-index: 100;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .badge-sin {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.12), rgba(16, 185, 129, 0.12));
+      border: 1px solid rgba(2, 132, 199, 0.30);
+      color: var(--accent-cyan);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .badge-sin .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-mint);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.55; transform: scale(0.85); }
+    }
+
+    .presentation-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .top-center {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    /* 10-Minute Countdown Timer */
+    .timer-widget {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 4px 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+
+    .timer-widget:hover {
+      border-color: var(--accent-sky);
+      background: #ffffff;
+    }
+
+    .timer-status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+    }
+
+    .timer-display {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .timer-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: var(--accent-emerald);
+      letter-spacing: 0.05em;
+    }
+
+    .top-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-ctrl {
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .btn-ctrl:hover {
+      background: var(--bg-surface);
+      color: var(--text-main);
+      border-color: var(--accent-sky);
+    }
+
+    .btn-ctrl.active {
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    /* Main Deck Container */
+    .deck-container {
+      position: relative;
+      width: 100vw;
+      height: calc(100vh - 54px - 44px);
+      margin-top: 54px;
+      z-index: 10;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      padding: clamp(14px, 2.2vh, 24px) clamp(22px, 3.6vw, 52px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      opacity: 0;
+      transform: translateX(50px) scale(0.985);
+      pointer-events: none;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+
+    .slide[data-slide="1"] {
+      justify-content: center;
+    }
+
+    .slide.active {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .slide.prev {
+      opacity: 0;
+      transform: translateX(-50px) scale(0.985);
+    }
+
+    /* Slide Header + Step Pill Bar */
+    .slide-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: clamp(10px, 1.5vh, 18px);
+      flex-wrap: nowrap;
+      flex-shrink: 0;
+    }
+
+    .slide-header {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .slide-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.10em;
+      color: var(--accent-cyan);
+      background: rgba(14, 165, 233, 0.10);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+
+    .slide-title {
+      font-size: clamp(20px, 2.25vw, 28px);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      color: var(--text-main);
+    }
+
+    .slide-title span.highlight {
+      background: linear-gradient(90deg, #0284c7, #7c3aed, #ea580c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .slide-subtitle {
+      font-size: clamp(13px, 1.25vw, 15px);
+      color: var(--text-muted);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    /* Sequential Step Controls on Slides 2..6 */
+    .seq-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      padding: 5px 8px;
+      border-radius: 999px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+
+    .seq-pill {
+      border: none;
+      background: var(--bg-card-muted);
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .seq-pill:hover {
+      background: #e2e8f0;
+      color: var(--text-main);
+    }
+
+    .seq-pill.done {
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--accent-emerald);
+    }
+
+    .seq-pill.current {
+      background: linear-gradient(135deg, #0284c7, #7c3aed);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.28);
+    }
+
+    .seq-btn-icon {
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+
+    .seq-btn-icon:hover {
+      background: var(--accent-sky);
+      color: #ffffff;
+      border-color: var(--accent-sky);
+    }
+
+    /* Slide Body Split */
+    .slide-body {
+      flex: 1;
+      display: flex;
+      align-items: stretch;
+      gap: clamp(20px, 2.8vw, 36px);
+      min-height: 0;
+    }
+
+    .slide-split-left {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .slide-split-right {
+      flex: 1.25;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.07);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slide-split-right svg {
+      width: 100%;
+      height: auto;
+      max-height: 50vh;
+      display: block;
+    }
+
+    .img-caption {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 8px;
+      font-weight: 500;
+    }
+
+    /* Feature / Context Cards with Sequential States */
+    .feature-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-subtle);
+      border-left-width: 5px;
+      border-radius: 12px;
+      padding: 13px 16px;
+      position: relative;
+      transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+      cursor: pointer;
+    }
+
+    .feature-card.accent-blue { border-left-color: #2563eb; }
+    .feature-card.accent-amber { border-left-color: #f59e0b; }
+    .feature-card.accent-rose { border-left-color: #e11d48; }
+    .feature-card.accent-emerald { border-left-color: #10b981; }
+    .feature-card.accent-cyan { border-left-color: #0284c7; }
+    .feature-card.accent-purple { border-left-color: #7c3aed; }
+
+    /* Sequential context visibility */
+    .feature-card.seq-pending {
+      opacity: 0.28;
+      transform: translateY(8px) scale(0.985);
+      filter: grayscale(0.5);
+    }
+
+    .feature-card.seq-active {
+      opacity: 1;
+      transform: translateY(0) scale(1.015);
+      box-shadow: 0 12px 28px rgba(2, 132, 199, 0.14);
+      border-color: rgba(2, 132, 199, 0.45);
+      background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+    }
+
+    .feature-card.seq-active.accent-amber {
+      box-shadow: 0 12px 28px rgba(245, 158, 11, 0.16);
+      border-color: rgba(245, 158, 11, 0.55);
+      background: linear-gradient(135deg, #ffffff 0%, #fffbeb 100%);
+    }
+
+    .feature-card.seq-active.accent-rose {
+      box-shadow: 0 12px 28px rgba(225, 29, 72, 0.15);
+      border-color: rgba(225, 29, 72, 0.50);
+      background: linear-gradient(135deg, #ffffff 0%, #fff1f2 100%);
+    }
+
+    .feature-card.seq-active.accent-emerald {
+      box-shadow: 0 12px 28px rgba(16, 185, 129, 0.15);
+      border-color: rgba(16, 185, 129, 0.50);
+      background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+    }
+
+    .feature-card.seq-active.accent-purple {
+      box-shadow: 0 12px 28px rgba(124, 58, 237, 0.14);
+      border-color: rgba(124, 58, 237, 0.50);
+      background: linear-gradient(135deg, #ffffff 0%, #f5f3ff 100%);
+    }
+
+    .feature-card.seq-done {
+      opacity: 0.92;
+      transform: translateY(0) scale(1);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 5px;
+    }
+
+    .card-head-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .icon-cyan { background: rgba(2, 132, 199, 0.14); color: var(--accent-cyan); }
+    .icon-blue { background: rgba(37, 99, 235, 0.14); color: #2563eb; }
+    .icon-amber { background: rgba(245, 158, 11, 0.18); color: #d97706; }
+    .icon-emerald { background: rgba(16, 185, 129, 0.16); color: var(--accent-emerald); }
+    .icon-purple { background: rgba(124, 58, 237, 0.14); color: var(--accent-purple); }
+    .icon-rose { background: rgba(225, 29, 72, 0.14); color: var(--accent-rose); }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .card-time-chip {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--bg-card-muted);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .feature-card.seq-active .card-time-chip {
+      background: rgba(15, 23, 42, 0.08);
+      color: var(--text-main);
+    }
+
+    .card-desc {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .card-desc strong {
+      color: var(--text-main);
+    }
+
+    /* Synthesis Callout Box on Slide 2 */
+    .formula-pill {
+      background: linear-gradient(135deg, #eff6ff, #ecfdf5, #fffbeb);
+      border: 1.5px solid rgba(2, 132, 199, 0.30);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      transition: all 0.45s ease;
+    }
+
+    .formula-pill.seq-pending {
+      opacity: 0.22;
+      transform: translateY(6px);
+    }
+
+    .formula-pill.seq-active,
+    .formula-pill.seq-done {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* SLIDE 1 COVER HERO */
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
+      align-items: center;
+      gap: clamp(24px, 3.5vw, 48px);
+      max-width: 1320px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .cover-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pill-vibrant {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+
+    .pill-amber { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
+    .pill-cyan { background: #e0f2fe; color: #0369a1; border: 1px solid #7dd3fc; }
+    .pill-purple { background: #ede9fe; color: #6d28d9; border: 1px solid #c4b5fd; }
+    .pill-emerald { background: #d1fae5; color: #047857; border: 1px solid #6ee7b7; }
+
+    .cover-title {
+      font-size: clamp(30px, 3.6vw, 46px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .cover-title .grad {
+      background: linear-gradient(120deg, #0284c7 0%, #7c3aed 48%, #ea580c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cover-sub {
+      font-size: clamp(14.5px, 1.35vw, 17px);
+      color: var(--text-secondary);
+      line-height: 1.55;
+      margin-bottom: 22px;
+    }
+
+    .group-card {
+      background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 14px 18px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .group-members-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .group-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .member-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 4px 12px 4px 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .member-avatar {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .group-meta-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-subtle);
+    }
+
+    .group-meta-line strong {
+      color: var(--text-main);
+    }
+
+    /* Slide 1 Live Looping Widget */
+    .live-loop-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 18px 42px rgba(2, 132, 199, 0.12);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .live-loop-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .live-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--accent-emerald);
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .live-clock-badge {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-main);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .live-regime-pill {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      transition: all 0.25s ease;
+    }
+
+    /* Continuous SVG animations */
+    @keyframes spinTurbine {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .turbine-rotor {
+      transform-origin: 0px 0px;
+      animation: spinTurbine 3.2s linear infinite;
+    }
+
+    @keyframes flowDash {
+      to { stroke-dashoffset: -36; }
+    }
+
+    .flow-line {
+      stroke-dasharray: 7 5;
+      animation: flowDash 1.4s linear infinite;
+    }
+
+    @keyframes sunPulse {
+      0%, 100% { transform: scale(1); opacity: 0.95; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+
+    .sun-pulse {
+      transform-origin: center;
+      animation: sunPulse 2.6s ease-in-out infinite;
+    }
+
+    /* Slide 2 Sequential SVG Draw Transitions */
+    .duck-layer {
+      opacity: 0;
+      transition: opacity 0.65s ease;
+    }
+
+    .duck-layer.visible {
+      opacity: 1;
+    }
+
+    .draw-path {
+      transition: stroke-dashoffset 1.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+    }
+
+    /* Diagram layer highlighting for Slides 3, 4, 5 */
+    .diag-group {
+      opacity: 0.22;
+      transition: all 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .diag-group.visible {
+      opacity: 1;
+    }
+
+    .diag-group.focused {
+      filter: drop-shadow(0 6px 14px rgba(2, 132, 199, 0.20));
+    }
+
+    /* Slide 6 Real Cockpit Switcher */
+    .cockpit-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .cockpit-tab {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .cockpit-tab:hover {
+      border-color: var(--accent-sky);
+      color: var(--text-main);
+    }
+
+    .cockpit-tab.active {
+      background: linear-gradient(135deg, #0284c7, #7c3aed);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    }
+
+    .cockpit-frame {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid var(--border-subtle);
+      background: #0f172a;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14);
+      position: relative;
+    }
+
+    .cockpit-frame img {
+      width: 100%;
+      max-height: 39vh;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+      transition: opacity 0.3s ease;
+    }
+
+    /* Bottom Navigation Bar */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      z-index: 100;
+    }
+
+    .progress-track {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: #e2e8f0;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #0284c7, #10b981, #f59e0b, #e11d48);
+      width: 16.6%;
+      transition: width 0.4s ease;
+    }
+
+    .slide-counter {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .hotkeys-bar {
+      font-size: 11px;
+      color: var(--text-muted);
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .hotkey {
+      background: var(--bg-card-muted);
+      border: 1px solid var(--border-subtle);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    .nav-buttons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-nav {
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+
+    .btn-nav:hover:not(:disabled) {
+      background: var(--accent-cyan);
+      color: #ffffff;
+      border-color: var(--accent-cyan);
+    }
+
+    .btn-nav:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    /* Speaker Notes Drawer (Light Mode) */
+    .speaker-drawer {
+      position: fixed;
+      top: 54px;
+      right: 0;
+      bottom: 44px;
+      width: min(430px, 92vw);
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(18px);
+      border-left: 1px solid var(--border-strong);
+      z-index: 95;
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -12px 0 32px rgba(15, 23, 42, 0.12);
+    }
+
+    .speaker-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-surface);
+    }
+
+    .drawer-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .drawer-body {
+      flex: 1;
+      padding: 18px;
+      overflow-y: auto;
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+
+    .drawer-body h4 {
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      letter-spacing: 0.08em;
+      font-weight: 800;
+    }
+
+    .speech-script {
+      background: var(--bg-surface);
+      border-left: 4px solid var(--accent-cyan);
+      padding: 13px 15px;
+      border-radius: 0 10px 10px 0;
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: var(--text-main);
+    }
+
+    .speech-tip {
+      margin-top: 14px;
+      padding: 11px 13px;
+      border-radius: 10px;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      font-size: 12.5px;
+      color: #92400e;
+    }
+
+    /* Overview Grid Modal (6 Slides) */
+    .overview-modal {
+      position: fixed;
+      inset: 54px 0 44px 0;
+      background: rgba(248, 250, 252, 0.96);
+      backdrop-filter: blur(16px);
+      z-index: 96;
+      display: none;
+      padding: 32px 40px;
+      overflow-y: auto;
+    }
+
+    .overview-modal.open {
+      display: block;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .overview-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+
+    .overview-card:hover {
+      border-color: var(--accent-sky);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(2, 132, 199, 0.12);
+    }
+
+    .overview-card.active {
+      border-color: var(--accent-cyan);
+      background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+    }
+
+    .overview-card-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent-cyan);
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .overview-card-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .overview-card-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    @media (max-width: 960px) {
+      .slide {
+        overflow-y: auto;
+      }
+      .slide-header-row {
+        flex-wrap: wrap;
+      }
+      .cover-grid,
+      .slide-body,
+      .overview-grid {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+      }
+      .hotkeys-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow"></div>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="top-left">
+      <div class="badge-sin">
+        <span class="pulse-dot"></span>
+        <span>Meios Energéticos · SIN</span>
+      </div>
+      <div class="presentation-title">
+        Curva do Pato, Fontes de Energia &amp; Arquitetura de Previsão
+      </div>
+    </div>
+
+    <div class="top-center">
+      <div class="timer-widget" id="timerWidget" title="Clique para iniciar ou pausar o cronômetro de 10 minutos">
+        <div class="timer-status-dot" id="timerDot"></div>
+        <div class="timer-display" id="timerDisplay">10:00</div>
+        <div class="timer-label" id="timerPace">Pronto</div>
+      </div>
+    </div>
+
+    <div class="top-right">
+      <button class="btn-ctrl" id="btnNotes" title="Abrir Roteiro de Fala (Tecla N)">
+        <span>🎤 Roteiro</span>
+      </button>
+      <button class="btn-ctrl" id="btnOverview" title="Grade Geral de Slides (Tecla O)">
+        <span>📑 Grade</span>
+      </button>
+      <button class="btn-ctrl" id="btnFullscreen" title="Tela Cheia (Tecla F)">
+        <span>⛶ Tela Cheia</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Deck -->
+  <main class="deck-container" id="deckContainer">
+
+    <!-- ================================================================ -->
+    <!-- SLIDE 1: CAPA DE ABERTURA COM ANIMAÇÃO EM LOOP + GRUPO           -->
+    <!-- ================================================================ -->
+    <section class="slide active" data-slide="1" data-steps="1">
+      <div class="cover-grid">
+        <div>
+          <div class="cover-badges">
+            <span class="pill-vibrant pill-amber">☀️ Disciplina: Meios Energéticos</span>
+            <span class="pill-vibrant pill-cyan">🦆 Curva do Pato no SIN</span>
+            <span class="pill-vibrant pill-purple">🏗️ Arquitetura &amp; Operação</span>
+          </div>
+
+          <h1 class="cover-title">
+            Entendendo a <span class="grad">Curva do Pato</span> nos Meios Energéticos
+          </h1>
+
+          <p class="cover-sub">
+            Uma explicação simples e visual de como a energia solar e eólica mudaram a operação da rede elétrica brasileira — conectando o equilíbrio de <strong>energia e potência</strong> à <strong>arquitetura de previsão</strong> do Cockpit-SIN.
+          </p>
+
+          <div class="group-card">
+            <div class="group-members-row">
+              <span class="group-label">Grupo:</span>
+              <span class="member-chip">
+                <span class="member-avatar" style="background: linear-gradient(135deg, #0284c7, #2563eb);">L</span>
+                Luiz
+              </span>
+              <span class="member-chip">
+                <span class="member-avatar" style="background: linear-gradient(135deg, #059669, #10b981);">M</span>
+                Mateus
+              </span>
+              <span class="member-chip">
+                <span class="member-avatar" style="background: linear-gradient(135deg, #ea580c, #f59e0b);">M</span>
+                Marcos
+              </span>
+            </div>
+            <div class="group-meta-line">
+              <span><strong>6 Slides</strong> Didáticos</span>
+              <span>•</span>
+              <span><strong>10 Minutos</strong></span>
+              <span>•</span>
+              <span><strong>Foco:</strong> Meios Energéticos &amp; Arquitetura</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Loop Animation Running on Cover While Waiting -->
+        <div class="live-loop-card">
+          <div class="live-loop-header">
+            <span class="live-status-pill">
+              <span class="pulse-dot" style="width:7px;height:7px;border-radius:50%;background:#10b981;"></span>
+              Sistema em Operação · Loop 24h
+            </span>
+            <span class="live-regime-pill pill-cyan" id="coverRegimePill">☀️ Dia Solar</span>
+            <span class="live-clock-badge" id="coverClock">12:00 BRT</span>
+          </div>
+
+          <svg viewBox="0 0 540 375" aria-label="Simulação animada em loop do sistema elétrico e da Curva do Pato">
+            <defs>
+              <linearGradient id="solarAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.30"/>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.02"/>
+              </linearGradient>
+              <linearGradient id="duckAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e11d48" stop-opacity="0.16"/>
+                <stop offset="100%" stop-color="#e11d48" stop-opacity="0.01"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Top animated energy network -->
+            <rect x="10" y="8" width="520" height="144" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+
+            <!-- Animated flow wires to central grid bus -->
+            <path d="M 75 94 Q 130 126 270 126" fill="none" stroke="#f59e0b" stroke-width="2.6" class="flow-line" id="coverFlowSolar"/>
+            <path d="M 200 94 Q 230 126 270 126" fill="none" stroke="#0284c7" stroke-width="2.6" class="flow-line"/>
+            <path d="M 335 94 Q 305 126 270 126" fill="none" stroke="#059669" stroke-width="2.8" class="flow-line" id="coverFlowHydro"/>
+            <path d="M 270 126 Q 380 126 465 94" fill="none" stroke="#7c3aed" stroke-width="2.8" class="flow-line"/>
+
+            <!-- Central SIN Bus Pill -->
+            <rect x="208" y="114" width="124" height="26" rx="13" fill="#0f172a"/>
+            <text x="270" y="131" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800" font-family="Inter, sans-serif">⚡ REDE SIN · 60 Hz</text>
+
+            <!-- Node 1: Solar -->
+            <g id="coverNodeSolar">
+              <rect x="22" y="18" width="106" height="76" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
+              <g transform="translate(75, 44)" id="coverSunIcon">
+                <g class="sun-pulse">
+                  <circle cx="0" cy="0" r="10" fill="#f59e0b"/>
+                  <g stroke="#ea580c" stroke-width="2" stroke-linecap="round">
+                    <line x1="0" y1="-16" x2="0" y2="-13"/>
+                    <line x1="0" y1="13" x2="0" y2="16"/>
+                    <line x1="-16" y1="0" x2="-13" y2="0"/>
+                    <line x1="13" y1="0" x2="16" y2="0"/>
+                    <line x1="-11" y1="-11" x2="-9" y2="-9"/>
+                    <line x1="9" y1="9" x2="11" y2="11"/>
+                    <line x1="-11" y1="11" x2="-9" y2="9"/>
+                    <line x1="9" y1="-9" x2="11" y2="-11"/>
+                  </g>
+                </g>
+              </g>
+              <text x="75" y="74" text-anchor="middle" fill="#b45309" font-size="11" font-weight="800">SOLAR</text>
+              <text x="75" y="87" text-anchor="middle" fill="#d97706" font-size="9.5" font-weight="600" id="coverSolarTag">Forte 10h–15h</text>
+            </g>
+
+            <!-- Node 2: Wind -->
+            <g>
+              <rect x="147" y="18" width="106" height="76" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.6"/>
+              <line x1="200" y1="44" x2="200" y2="62" stroke="#0369a1" stroke-width="2.5" stroke-linecap="round"/>
+              <g transform="translate(200, 42)">
+                <g class="turbine-rotor">
+                  <path d="M 0 0 L -3 -15 L 3 -15 Z" fill="#0284c7"/>
+                  <path d="M 0 0 L 14 7 L 11 12 Z" fill="#0ea5e9"/>
+                  <path d="M 0 0 L -14 7 L -11 12 Z" fill="#0369a1"/>
+                  <circle cx="0" cy="0" r="3" fill="#0f172a"/>
+                </g>
+              </g>
+              <text x="200" y="74" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="800">EÓLICA</text>
+              <text x="200" y="87" text-anchor="middle" fill="#0284c7" font-size="9.5" font-weight="600">Vento Contínuo</text>
+            </g>
+
+            <!-- Node 3: Hydro & BESS -->
+            <g>
+              <rect x="282" y="18" width="106" height="76" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+              <rect x="317" y="31" width="36" height="20" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+              <rect x="353" y="37" width="4" height="8" rx="1.5" fill="#059669"/>
+              <rect x="320" y="34" width="24" height="14" rx="2" fill="#10b981" id="coverBattFill"/>
+              <text x="335" y="74" text-anchor="middle" fill="#047857" font-size="11" font-weight="800">HIDRO / BESS</text>
+              <text x="335" y="87" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="600" id="coverHydroTag">Reserva Rápida</text>
+            </g>
+
+            <!-- Node 4: Consumo / Cidades -->
+            <g>
+              <rect x="412" y="18" width="106" height="76" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+              <g fill="#7c3aed">
+                <rect x="441" y="42" width="10" height="18" rx="1.5"/>
+                <rect x="454" y="32" width="13" height="28" rx="1.5"/>
+                <rect x="470" y="38" width="11" height="22" rx="1.5"/>
+                <rect x="483" y="46" width="8" height="14" rx="1.5"/>
+              </g>
+              <text x="465" y="74" text-anchor="middle" fill="#5b21b6" font-size="11" font-weight="800">CONSUMO</text>
+              <text x="465" y="87" text-anchor="middle" fill="#7c3aed" font-size="9.5" font-weight="600" id="coverLoadTag">Pico às 18h–21h</text>
+            </g>
+
+            <!-- Bottom Live 24h Curve Mini-Monitor -->
+            <rect x="10" y="164" width="520" height="202" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+            <!-- Subtle vertical grid -->
+            <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3">
+              <line x1="48" y1="184" x2="48" y2="334"/>
+              <line x1="160" y1="184" x2="160" y2="334"/>
+              <line x1="272" y1="184" x2="272" y2="334"/>
+              <line x1="384" y1="184" x2="384" y2="334"/>
+              <line x1="496" y1="184" x2="496" y2="334"/>
+            </g>
+
+            <!-- Baseline & Hour labels -->
+            <line x1="48" y1="334" x2="496" y2="334" stroke="#94a3b8" stroke-width="1.4"/>
+            <text x="48" y="352" text-anchor="middle" fill="#64748b" font-size="10" font-family="JetBrains Mono, monospace">00h</text>
+            <text x="160" y="352" text-anchor="middle" fill="#64748b" font-size="10" font-family="JetBrains Mono, monospace">06h</text>
+            <text x="272" y="352" text-anchor="middle" fill="#d97706" font-size="10" font-weight="700" font-family="JetBrains Mono, monospace">12h (Sol)</text>
+            <text x="384" y="352" text-anchor="middle" fill="#e11d48" font-size="10" font-weight="700" font-family="JetBrains Mono, monospace">18h (Rampa)</text>
+            <text x="496" y="352" text-anchor="middle" fill="#64748b" font-size="10" font-family="JetBrains Mono, monospace">24h</text>
+
+            <!-- Solar curve area -->
+            <path d="M 160 334 C 200 334, 224 238, 272 238 C 320 238, 344 334, 384 334 Z" fill="url(#solarAreaGrad)"/>
+            <path d="M 160 334 C 200 334, 224 238, 272 238 C 320 238, 344 334, 384 334" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 4"/>
+
+            <!-- Demanda Bruta -->
+            <path d="M 48 256 C 104 264, 130 250, 160 238 C 205 224, 240 220, 272 220 C 315 220, 348 214, 376 202 C 394 192, 408 188, 424 196 C 452 212, 474 238, 496 248"
+                  fill="none" stroke="#2563eb" stroke-width="2.4" stroke-opacity="0.75"/>
+
+            <!-- Curva do Pato (Carga Líquida) -->
+            <path d="M 48 256 C 104 264, 130 250, 160 238 C 200 248, 232 308, 272 308 C 312 308, 348 260, 384 198 C 398 188, 412 188, 426 196 C 452 212, 474 238, 496 248 L 496 334 L 48 334 Z"
+                  fill="url(#duckAreaGrad)"/>
+            <path id="coverDuckPath"
+                  d="M 48 256 C 104 264, 130 250, 160 238 C 200 248, 232 308, 272 308 C 312 308, 348 260, 384 198 C 398 188, 412 188, 426 196 C 452 212, 474 238, 496 248"
+                  fill="none" stroke="#e11d48" stroke-width="3.6" stroke-linecap="round"/>
+
+            <!-- Legend Top Left inside chart -->
+            <g font-size="10" font-weight="700" font-family="Inter, sans-serif">
+              <circle cx="58" cy="179" r="4" fill="#2563eb"/>
+              <text x="67" y="182.5" fill="#1e40af">Demanda Total</text>
+              <circle cx="164" cy="179" r="4" fill="#f59e0b"/>
+              <text x="173" y="182.5" fill="#b45309">Solar</text>
+              <circle cx="222" cy="179" r="4" fill="#e11d48"/>
+              <text x="231" y="182.5" fill="#be123c">Carga Líquida (Curva do Pato)</text>
+            </g>
+
+            <!-- Live Moving Cursor -->
+            <line id="coverScanLine" x1="272" y1="188" x2="272" y2="334" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4 3"/>
+            <circle id="coverScanDotOuter" cx="272" cy="308" r="10" fill="rgba(225, 29, 72, 0.20)"/>
+            <circle id="coverScanDot" cx="272" cy="308" r="5.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SLIDE 2: O QUE É A CURVA DO PATO (SEQUENCIAL + CONTEXTO ~6s)     -->
+    <!-- ================================================================ -->
+    <section class="slide" data-slide="2" data-steps="4">
+      <div class="slide-header-row">
+        <div class="slide-header">
+          <div class="slide-tag">§ 1. Conceito Fundamental</div>
+          <h2 class="slide-title">O que é a <span class="highlight">Curva do Pato</span>?</h2>
+          <p class="slide-subtitle">Acompanhe passo a passo como o sol e a rotina das pessoas desenham o perfil do pato ao longo das 24 horas.</p>
+        </div>
+        <div class="seq-controls" data-seq-for="2">
+          <button class="seq-pill current" data-step="1">1. Demanda</button>
+          <button class="seq-pill" data-step="2">2. Barriga</button>
+          <button class="seq-pill" data-step="3">3. Pescoço</button>
+          <button class="seq-pill" data-step="4">4. Síntese</button>
+          <button class="seq-btn-icon" data-action="toggle" title="Pausar / Continuar sequência">⏸</button>
+          <button class="seq-btn-icon" data-action="replay" title="Reproduzir do início">↺</button>
+        </div>
+      </div>
+
+      <div class="slide-body">
+        <div class="slide-split-left">
+          <div class="feature-card accent-blue seq-pending" data-step-card="1">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-blue">1</div>
+                <h3 class="card-title">Consumo do Dia (Demanda Bruta)</h3>
+              </div>
+              <span class="card-time-chip">00h – 24h</span>
+            </div>
+            <p class="card-desc">É toda a eletricidade que casas, comércios e indústrias consomem. Sobe pela manhã, mantém-se alta à tarde e atinge o <strong>pico entre 18h e 21h</strong>.</p>
+          </div>
+
+          <div class="feature-card accent-amber seq-pending" data-step-card="2">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-amber">2</div>
+                <h3 class="card-title">A "Barriga do Pato" (Meio-dia Solar)</h3>
+              </div>
+              <span class="card-time-chip">10h – 15h</span>
+            </div>
+            <p class="card-desc">Com o sol forte, painéis solares geram muita energia barata e derrubam o que sobra para as usinas tradicionais. Se gerar mais que o consumo, ocorre corte (<strong>curtailment</strong>).</p>
+          </div>
+
+          <div class="feature-card accent-rose seq-pending" data-step-card="3">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-rose">3</div>
+                <h3 class="card-title">O "Pescoço do Pato" (Rampa das 18h)</h3>
+              </div>
+              <span class="card-time-chip">17h – 19h</span>
+            </div>
+            <p class="card-desc">O sol se põe rápido justamente quando as famílias chegam em casa (luzes, chuveiro elétrico, ar-condicionado). As usinas controláveis precisam subir potência em ritmo acelerado.</p>
+          </div>
+
+          <div class="formula-pill seq-pending" data-step-card="4">
+            <span>📐 Regra Simples: <strong>Carga Líquida = Demanda Total − Solar (− Eólica)</strong></span>
+            <span class="pill-vibrant pill-emerald" style="font-size:10.5px; padding:3px 9px;">Sobra às 12h · Rampa às 18h</span>
+          </div>
+        </div>
+
+        <div class="slide-split-right">
+          <svg id="duckSvg" viewBox="0 0 640 390" aria-label="Construção sequencial da Curva do Pato">
+            <defs>
+              <linearGradient id="bellyFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.04"/>
+              </linearGradient>
+              <linearGradient id="neckFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e11d48" stop-opacity="0.20"/>
+                <stop offset="100%" stop-color="#e11d48" stop-opacity="0.03"/>
+              </linearGradient>
+              <marker id="arrowRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48"/>
+              </marker>
+            </defs>
+
+            <!-- Chart Frame & Axes -->
+            <rect x="56" y="42" width="554" height="295" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+
+            <!-- Horizontal Grid -->
+            <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4">
+              <line x1="56" y1="100" x2="610" y2="100"/>
+              <line x1="56" y1="160" x2="610" y2="160"/>
+              <line x1="56" y1="220" x2="610" y2="220"/>
+              <line x1="56" y1="280" x2="610" y2="280"/>
+            </g>
+
+            <!-- Vertical Hour Markers -->
+            <g stroke="#e2e8f0" stroke-width="1">
+              <line x1="195" y1="42" x2="195" y2="337"/>
+              <line x1="333" y1="42" x2="333" y2="337"/>
+              <line x1="471" y1="42" x2="471" y2="337"/>
+            </g>
+
+            <!-- Axis Labels -->
+            <text x="48" y="340" text-anchor="end" fill="#64748b" font-size="10.5" font-family="JetBrains Mono, monospace">0</text>
+            <text x="48" y="224" text-anchor="end" fill="#64748b" font-size="10.5" font-family="JetBrains Mono, monospace">50%</text>
+            <text x="48" y="104" text-anchor="end" fill="#64748b" font-size="10.5" font-family="JetBrains Mono, monospace">100%</text>
+            <text x="20" y="195" text-anchor="middle" transform="rotate(-90 20 195)" fill="#475569" font-size="11" font-weight="700">Potência (MW)</text>
+
+            <text x="56" y="357" text-anchor="middle" fill="#64748b" font-size="11" font-weight="600" font-family="JetBrains Mono, monospace">00h</text>
+            <text x="195" y="357" text-anchor="middle" fill="#64748b" font-size="11" font-weight="600" font-family="JetBrains Mono, monospace">06h</text>
+            <text x="333" y="357" text-anchor="middle" fill="#d97706" font-size="11" font-weight="800" font-family="JetBrains Mono, monospace">12h (Meio-dia)</text>
+            <text x="471" y="357" text-anchor="middle" fill="#e11d48" font-size="11" font-weight="800" font-family="JetBrains Mono, monospace">18h (Pôr do sol)</text>
+            <text x="610" y="357" text-anchor="middle" fill="#64748b" font-size="11" font-weight="600" font-family="JetBrains Mono, monospace">24h</text>
+
+            <!-- Top Legend -->
+            <g font-size="11" font-weight="700" font-family="Inter, sans-serif">
+              <line x1="65" y1="22" x2="85" y2="22" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+              <text x="91" y="26" fill="#1e3a8a">Demanda Total</text>
+
+              <line x1="206" y1="22" x2="226" y2="22" stroke="#f59e0b" stroke-width="3" stroke-dasharray="5 3" stroke-linecap="round"/>
+              <text x="232" y="26" fill="#b45309">Geração Solar</text>
+
+              <line x1="340" y1="22" x2="360" y2="22" stroke="#e11d48" stroke-width="3.8" stroke-linecap="round"/>
+              <text x="366" y="26" fill="#be123c">Carga Líquida (Pato)</text>
+            </g>
+
+            <!-- STEP 2 ZONE: Belly highlight (underneath lines) -->
+            <g id="duckStage2Zone" class="duck-layer">
+              <rect x="276" y="42" width="116" height="295" fill="url(#bellyFill)"/>
+              <path d="M 195 337 C 242 337, 275 190, 333 190 C 391 190, 424 337, 471 337 Z" fill="rgba(245, 158, 11, 0.14)"/>
+            </g>
+
+            <!-- STEP 3 ZONE: Neck highlight -->
+            <g id="duckStage3Zone" class="duck-layer">
+              <rect x="436" y="42" width="76" height="295" fill="url(#neckFill)"/>
+            </g>
+
+            <!-- STEP 1 CURVE: Demanda Total -->
+            <path id="duckDemandPath" class="draw-path"
+                  d="M 56 180 C 110 194, 150 178, 195 154 C 248 132, 290 128, 333 128 C 380 128, 415 120, 448 106 C 472 94, 486 78, 502 80 C 532 86, 568 128, 610 156"
+                  fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+
+            <!-- STEP 2 CURVES: Solar + Net Load Belly (0h..15h) -->
+            <path id="duckSolarPath" class="draw-path"
+                  d="M 195 337 C 242 337, 275 190, 333 190 C 391 190, 424 337, 471 337"
+                  fill="none" stroke="#f59e0b" stroke-width="3.2" stroke-dasharray="7 5" stroke-linecap="round"/>
+
+            <path id="duckNetBellyPath" class="draw-path"
+                  d="M 56 180 C 110 194, 150 178, 195 154 C 242 178, 282 276, 333 276 C 365 276, 386 254, 405 228"
+                  fill="none" stroke="#e11d48" stroke-width="4.4" stroke-linecap="round"/>
+
+            <!-- STEP 3 CURVE: Net Load Neck & Head (15h..24h) -->
+            <path id="duckNetNeckPath" class="draw-path"
+                  d="M 405 228 C 432 192, 456 122, 480 88 C 492 78, 500 78, 512 84 C 542 98, 574 134, 610 156"
+                  fill="none" stroke="#e11d48" stroke-width="4.8" stroke-linecap="round"/>
+
+            <!-- STEP 4: Wind complementary dotted reference -->
+            <g id="duckStage4Wind" class="duck-layer">
+              <path d="M 56 266 C 140 278, 250 296, 333 298 C 420 298, 510 264, 610 262"
+                    fill="none" stroke="#0891b2" stroke-width="2.2" stroke-dasharray="3 5"/>
+              <text x="68" y="252" fill="#0e7490" font-size="10.5" font-weight="800">💨 Eólica (forte à noite)</text>
+            </g>
+
+            <!-- CALLOUTS (non-overlapping positions) -->
+            <!-- Callout 1: Demanda -->
+            <g id="duckCallout1" class="duck-layer">
+              <rect x="74" y="64" width="154" height="40" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+              <text x="151" y="80" text-anchor="middle" fill="#1d4ed8" font-size="10.5" font-weight="800">1. Demanda Total</text>
+              <text x="151" y="95" text-anchor="middle" fill="#334155" font-size="9.5" font-weight="600">Consumo das famílias e indústria</text>
+            </g>
+
+            <!-- Callout 2: Barriga -->
+            <g id="duckCallout2" class="duck-layer">
+              <rect x="252" y="54" width="166" height="44" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="335" y="72" text-anchor="middle" fill="#b45309" font-size="10.5" font-weight="800">2. Barriga do Pato</text>
+              <text x="335" y="87" text-anchor="middle" fill="#78350f" font-size="9.5" font-weight="600">Sol forte derruba carga líquida</text>
+              <line x1="333" y1="98" x2="333" y2="268" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <circle cx="333" cy="276" r="5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.8"/>
+            </g>
+
+            <!-- Callout 3: Pescoço -->
+            <g id="duckCallout3" class="duck-layer">
+              <rect x="444" y="198" width="156" height="50" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+              <text x="522" y="216" text-anchor="middle" fill="#be123c" font-size="10.5" font-weight="800">3. Pescoço do Pato</text>
+              <text x="522" y="231" text-anchor="middle" fill="#881337" font-size="9.5" font-weight="700">Sol cai + consumo sobe</text>
+              <text x="522" y="243" text-anchor="middle" fill="#e11d48" font-size="9.5" font-weight="800">Rampa +4.200 MW em 2h!</text>
+              <line x1="482" y1="198" x2="459" y2="143" stroke="#e11d48" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+              <circle cx="455" cy="134" r="5.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+            </g>
+
+            <!-- Callout 4: Formula Banner inside chart -->
+            <g id="duckCallout4" class="duck-layer">
+              <rect x="136" y="303" width="388" height="26" rx="13" fill="#0f172a"/>
+              <text x="330" y="320" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">
+                Carga Líquida = Demanda Total − Solar (− Eólica)
+              </text>
+            </g>
+          </svg>
+          <div class="img-caption">Construção sequencial automática (~6s por etapa) · Clique nas etapas acima ou nos cards para navegar livremente.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SLIDE 3: MEIOS ENERGÉTICOS — ENERGIA VS POTÊNCIA                 -->
+    <!-- ================================================================ -->
+    <section class="slide" data-slide="3" data-steps="3">
+      <div class="slide-header-row">
+        <div class="slide-header">
+          <div class="slide-tag">§ 2. Fundamentos de Meios Energéticos</div>
+          <h2 class="slide-title">Energia ≠ Potência: <span class="highlight">O Papel de Cada Fonte</span></h2>
+          <p class="slide-subtitle">Por que ter muita energia solar ao meio-dia não resolve sozinho a rampa das 18 horas.</p>
+        </div>
+        <div class="seq-controls" data-seq-for="3">
+          <button class="seq-pill current" data-step="1">1. Variáveis</button>
+          <button class="seq-pill" data-step="2">2. Flexíveis</button>
+          <button class="seq-pill" data-step="3">3. Rede SIN</button>
+          <button class="seq-btn-icon" data-action="toggle" title="Pausar / Continuar">⏸</button>
+          <button class="seq-btn-icon" data-action="replay" title="Reproduzir">↺</button>
+        </div>
+      </div>
+
+      <div class="slide-body">
+        <div class="slide-split-left">
+          <div class="feature-card accent-amber seq-pending" data-step-card="1">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-amber">☀️</div>
+                <h3 class="card-title">Solar &amp; Eólica: Geradores de Energia (MWh)</h3>
+              </div>
+              <span class="card-time-chip">Baixo Custo</span>
+            </div>
+            <p class="card-desc">Entregam <strong>volume de energia limpa e barata</strong>, mas dependem de sol e vento. Sem peças girantes pesadas (especialmente na solar), não oferecem <strong>inércia</strong> nem controle fino de rampa.</p>
+          </div>
+
+          <div class="feature-card accent-emerald seq-pending" data-step-card="2">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-emerald">💧</div>
+                <h3 class="card-title">Hidrelétricas &amp; Baterias: Potência Rápida (MW)</h3>
+              </div>
+              <span class="card-time-chip">Flexibilidade</span>
+            </div>
+            <p class="card-desc">São o músculo da rede: entregam <strong>potência controlável na hora exata</strong> e mantêm a frequência em <strong>60 Hz</strong> (inércia das turbinas + reserva girante + descarga de baterias BESS).</p>
+          </div>
+
+          <div class="feature-card accent-purple seq-pending" data-step-card="3">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-purple">🔌</div>
+                <h3 class="card-title">Termelétricas &amp; Interligação do SIN</h3>
+              </div>
+              <span class="card-time-chip">Segurança</span>
+            </div>
+            <p class="card-desc">O <strong>SIN</strong> conecta Norte, Nordeste, Sudeste e Sul para diluir nuvens e ventos locais. Quando falta água ou transmissão na rampa, entram as <strong>termelétricas</strong> (mais caras e emissoras).</p>
+          </div>
+        </div>
+
+        <div class="slide-split-right">
+          <svg viewBox="0 0 600 390" aria-label="Comparação dos Meios Energéticos no SIN">
+            <!-- Central Grid Spine -->
+            <rect x="242" y="132" width="116" height="92" rx="16" fill="#0f172a"/>
+            <text x="300" y="168" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">SISTEMA SIN</text>
+            <text x="300" y="187" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="900">60,0 Hz</text>
+            <text x="300" y="206" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="600">Equilíbrio Contínuo</text>
+
+            <!-- STEP 1: Solar & Wind -->
+            <g class="diag-group" data-diag-step="1">
+              <rect x="18" y="22" width="194" height="128" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+              <text x="115" y="47" text-anchor="middle" fill="#b45309" font-size="12.5" font-weight="900">1. FONTES VARIÁVEIS</text>
+              <text x="115" y="67" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">☀️ Solar + 💨 Eólica</text>
+              <rect x="34" y="80" width="162" height="24" rx="6" fill="#fef3c7"/>
+              <text x="115" y="96" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="800">+ Muita Energia (MWh)</text>
+              <text x="115" y="122" text-anchor="middle" fill="#b45309" font-size="10" font-weight="600">− Sem controle do clima</text>
+              <text x="115" y="137" text-anchor="middle" fill="#b45309" font-size="10" font-weight="600">− Baixa / zero inércia física</text>
+              <path d="M 212 108 Q 228 138 242 156" fill="none" stroke="#f59e0b" stroke-width="3" class="flow-line"/>
+            </g>
+
+            <!-- STEP 2: Hydro & BESS -->
+            <g class="diag-group" data-diag-step="2">
+              <rect x="18" y="206" width="194" height="128" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+              <text x="115" y="231" text-anchor="middle" fill="#047857" font-size="12.5" font-weight="900">2. FONTES FLEXÍVEIS</text>
+              <text x="115" y="251" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">💧 Hidrelétricas + 🔋 BESS</text>
+              <rect x="34" y="264" width="162" height="24" rx="6" fill="#d1fae5"/>
+              <text x="115" y="280" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">+ Potência Rápida (MW)</text>
+              <text x="115" y="306" text-anchor="middle" fill="#047857" font-size="10" font-weight="600">✓ Alta inércia (60 Hz) e rampa</text>
+              <text x="115" y="321" text-anchor="middle" fill="#047857" font-size="10" font-weight="600">✓ Absorve excesso às 12h</text>
+              <path d="M 212 252 Q 228 220 242 200" fill="none" stroke="#10b981" stroke-width="3" class="flow-line"/>
+            </g>
+
+            <!-- STEP 3: Thermals & 4 Subsystems -->
+            <g class="diag-group" data-diag-step="3">
+              <rect x="388" y="22" width="194" height="128" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+              <text x="485" y="47" text-anchor="middle" fill="#be123c" font-size="12.5" font-weight="900">3A. RETAGUARDA FIRME</text>
+              <text x="485" y="67" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">🔥 Usinas Termelétricas</text>
+              <rect x="404" y="80" width="162" height="24" rx="6" fill="#ffe4e6"/>
+              <text x="485" y="96" text-anchor="middle" fill="#9f1239" font-size="10.5" font-weight="800">Despacho Garantido</text>
+              <text x="485" y="122" text-anchor="middle" fill="#be123c" font-size="10" font-weight="600">✓ Entra na falta de água/rampa</text>
+              <text x="485" y="137" text-anchor="middle" fill="#be123c" font-size="10" font-weight="600">− Custo e emissões mais altos</text>
+              <path d="M 388 108 Q 372 138 358 156" fill="none" stroke="#e11d48" stroke-width="3" class="flow-line"/>
+
+              <rect x="388" y="206" width="194" height="128" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+              <text x="485" y="231" text-anchor="middle" fill="#5b21b6" font-size="12.5" font-weight="900">3B. INTERLIGAÇÃO (SIN)</text>
+              <text x="485" y="251" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">🗺️ N · NE · SE/CO · S</text>
+              <rect x="404" y="264" width="162" height="24" rx="6" fill="#ede9fe"/>
+              <text x="485" y="280" text-anchor="middle" fill="#5b21b6" font-size="10.5" font-weight="800">Troca Regional de Energia</text>
+              <text x="485" y="306" text-anchor="middle" fill="#5b21b6" font-size="10" font-weight="600">✓ Dilui nuvens e rajadas locais</text>
+              <text x="485" y="321" text-anchor="middle" fill="#5b21b6" font-size="10" font-weight="600">− Limite nos troncos de envio</text>
+              <path d="M 388 252 Q 372 220 358 200" fill="none" stroke="#7c3aed" stroke-width="3" class="flow-line"/>
+            </g>
+
+            <!-- Bottom Key Distinction -->
+            <rect x="18" y="348" width="564" height="32" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+            <text x="300" y="368" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="800">
+              💡 Em Meios Energéticos: <tspan fill="#d97706">Energia (MWh)</tspan> = Volume no dia  ·  <tspan fill="#059669">Potência (MW)</tspan> = Velocidade na rampa
+            </text>
+          </svg>
+          <div class="img-caption">Complementaridade entre os meios energéticos no Sistema Interligado Nacional.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SLIDE 4: POR QUE PREVER A RAMPA IMPORTA? (INCERTEZA & BESS)      -->
+    <!-- ================================================================ -->
+    <section class="slide" data-slide="4" data-steps="3">
+      <div class="slide-header-row">
+        <div class="slide-header">
+          <div class="slide-tag">§ 3. Operação &amp; Decisão</div>
+          <h2 class="slide-title">Por que <span class="highlight">Prever a Rampa</span> Importa?</h2>
+          <p class="slide-subtitle">Como sair de um palpite único para faixas seguras de previsão e uso inteligente de baterias.</p>
+        </div>
+        <div class="seq-controls" data-seq-for="4">
+          <button class="seq-pill current" data-step="1">1. Erro Único</button>
+          <button class="seq-pill" data-step="2">2. Custos</button>
+          <button class="seq-pill" data-step="3">3. Margem &amp; BESS</button>
+          <button class="seq-btn-icon" data-action="toggle" title="Pausar / Continuar">⏸</button>
+          <button class="seq-btn-icon" data-action="replay" title="Reproduzir">↺</button>
+        </div>
+      </div>
+
+      <div class="slide-body">
+        <div class="slide-split-left">
+          <div class="feature-card accent-cyan seq-pending" data-step-card="1">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-cyan">🎯</div>
+                <h3 class="card-title">O Problema de Olhar Só um Número Médio</h3>
+              </div>
+              <span class="card-time-chip">Incerteza</span>
+            </div>
+            <p class="card-desc">Dizer apenas "teremos 10.000 MW" não prepara a sala de controle. Se passar uma nuvem densa ou cair o vento na hora da rampa, a geração despenca em minutos.</p>
+          </div>
+
+          <div class="feature-card accent-rose seq-pending" data-step-card="2">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-rose">⚖️</div>
+                <h3 class="card-title">Errar para Mais vs. Errar para Menos</h3>
+              </div>
+              <span class="card-time-chip">Assimetria</span>
+            </div>
+            <p class="card-desc"><strong>Faltou energia na rampa:</strong> risco de queda de frequência e acionamento de térmicas caras. <strong>Sobrou energia na rede:</strong> o ONS manda desligar usinas limpas (<em>curtailment</em>).</p>
+          </div>
+
+          <div class="feature-card accent-emerald seq-pending" data-step-card="3">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-emerald">🔋</div>
+                <h3 class="card-title">Faixa Segura + Baterias (BESS)</h3>
+              </div>
+              <span class="card-time-chip">Solução</span>
+            </div>
+            <p class="card-desc">Com previsão em <strong>faixas (mínimo, provável e máximo)</strong> e alertas antecipados, carregamos baterias na barriga solar (12h) e descarregamos no pescoço (18h) — reduzindo <strong>49,8%</strong> do custo de reserva no protótipo.</p>
+          </div>
+        </div>
+
+        <div class="slide-split-right">
+          <svg viewBox="0 0 600 390" aria-label="Previsão por faixa de segurança e despacho de bateria BESS">
+            <!-- STEP 1: Point vs Uncertainty Band -->
+            <g class="diag-group" data-diag-step="1">
+              <rect x="20" y="16" width="560" height="128" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+              <text x="38" y="38" fill="#0f172a" font-size="12" font-weight="800">1. Previsão Única vs. Faixa Segura (P10 – P90)</text>
+
+              <!-- Confidence Band Ribbon -->
+              <path d="M 46 102 C 130 96, 220 82, 300 66 C 380 52, 460 44, 554 40 L 554 90 C 460 94, 380 98, 300 104 C 220 110, 130 114, 46 116 Z"
+                    fill="rgba(14, 165, 233, 0.16)" stroke="rgba(2, 132, 199, 0.35)" stroke-width="1" stroke-dasharray="3 3"/>
+              <!-- Point forecast -->
+              <path d="M 46 109 C 130 104, 220 94, 300 84 C 380 74, 460 66, 554 62"
+                    fill="none" stroke="#0284c7" stroke-width="2.8" stroke-dasharray="6 4"/>
+              <!-- Sudden drop real curve -->
+              <path d="M 46 109 C 130 102, 220 96, 300 84 C 355 88, 398 103, 456 99 C 498 96, 526 88, 554 82"
+                    fill="none" stroke="#e11d48" stroke-width="3.2" stroke-linecap="round"/>
+
+              <rect x="336" y="110" width="222" height="25" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+              <text x="447" y="126.5" text-anchor="middle" fill="#be123c" font-size="10.5" font-weight="800">⚠️ Queda real: faixa evita surpresa!</text>
+            </g>
+
+            <!-- STEP 2: Asymmetric Cost -->
+            <g class="diag-group" data-diag-step="2">
+              <rect x="20" y="158" width="272" height="96" rx="14" fill="#fff1f2" stroke="#fb7185" stroke-width="1.6"/>
+              <text x="156" y="182" text-anchor="middle" fill="#be123c" font-size="12" font-weight="900">📉 FALTOU ENERGIA</text>
+              <text x="156" y="203" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">• Risco à frequência (60 Hz)</text>
+              <text x="156" y="221" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">• Liga térmica emergencial cara</text>
+              <text x="156" y="239" text-anchor="middle" fill="#e11d48" font-size="10.5" font-weight="800">Impacto: Segurança &amp; Custo Alto</text>
+
+              <rect x="308" y="158" width="272" height="96" rx="14" fill="#fffbeb" stroke="#fbbf24" stroke-width="1.6"/>
+              <text x="444" y="182" text-anchor="middle" fill="#b45309" font-size="12" font-weight="900">📈 SOBROU ENERGIA</text>
+              <text x="444" y="203" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">• Rede não absorve o excesso</text>
+              <text x="444" y="221" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">• Corte forçado (Curtailment)</text>
+              <text x="444" y="239" text-anchor="middle" fill="#d97706" font-size="10.5" font-weight="800">Impacto: Desperdício Renovável</text>
+            </g>
+
+            <!-- STEP 3: BESS Action -->
+            <g class="diag-group" data-diag-step="3">
+              <rect x="20" y="268" width="560" height="108" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+              <text x="38" y="292" fill="#065f46" font-size="12" font-weight="900">3. Ação Inteligente: Armazenamento (BESS) + Despacho Hidráulico</text>
+
+              <rect x="38" y="306" width="166" height="52" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.5"/>
+              <text x="121" y="328" text-anchor="middle" fill="#b45309" font-size="11" font-weight="800">☀️ 12h · Barriga Solar</text>
+              <text x="121" y="346" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600">Bateria CARREGA excesso</text>
+
+              <path d="M 212 332 L 248 332" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+              <polygon points="248,326 260,332 248,338" fill="#059669"/>
+
+              <rect x="266" y="306" width="166" height="52" rx="10" fill="#ffffff" stroke="#fb7185" stroke-width="1.5"/>
+              <text x="349" y="328" text-anchor="middle" fill="#be123c" font-size="11" font-weight="800">⚡ 18h · Pescoço do Pato</text>
+              <text x="349" y="346" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600">Bateria DESCARREGA rápido</text>
+
+              <rect x="448" y="306" width="116" height="52" rx="10" fill="#059669"/>
+              <text x="506" y="329" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="900" font-family="JetBrains Mono, monospace">−49,8%</text>
+              <text x="506" y="346" text-anchor="middle" fill="#d1fae5" font-size="9.5" font-weight="700">Custo de reserva</text>
+            </g>
+          </svg>
+          <div class="img-caption">Do risco da média única ao uso estratégico de faixas de segurança e baterias na Curva do Pato.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SLIDE 5: ARQUITETURA DA SOLUÇÃO (SIMPLES E VISUAL)               -->
+    <!-- ================================================================ -->
+    <section class="slide" data-slide="5" data-steps="3">
+      <div class="slide-header-row">
+        <div class="slide-header">
+          <div class="slide-tag">§ 4. Arquitetura do Sistema</div>
+          <h2 class="slide-title">Arquitetura da Solução: <span class="highlight">Dos Dados à Decisão</span></h2>
+          <p class="slide-subtitle">Como organizamos o sistema em três camadas modulares para monitorar e prever rampas no SIN.</p>
+        </div>
+        <div class="seq-controls" data-seq-for="5">
+          <button class="seq-pill current" data-step="1">1. Dados</button>
+          <button class="seq-pill" data-step="2">2. Hermes IA</button>
+          <button class="seq-pill" data-step="3">3. Cockpit</button>
+          <button class="seq-btn-icon" data-action="toggle" title="Pausar / Continuar">⏸</button>
+          <button class="seq-btn-icon" data-action="replay" title="Reproduzir">↺</button>
+        </div>
+      </div>
+
+      <div class="slide-body">
+        <div class="slide-split-left">
+          <div class="feature-card accent-cyan seq-pending" data-step-card="1">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-cyan">📥</div>
+                <h3 class="card-title">Camada 1 — Dados Reais (ONS &amp; Clima)</h3>
+              </div>
+              <span class="card-time-chip">Entrada</span>
+            </div>
+            <p class="card-desc">Agentes de coleta buscam automaticamente séries horárias do <strong>ONS</strong> (carga e geração por fonte) e dados climáticos (vento e sol), gravando em banco local confiável (<strong>SQLite</strong>, sem dados fictícios).</p>
+          </div>
+
+          <div class="feature-card accent-purple seq-pending" data-step-card="2">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-purple">🧠</div>
+                <h3 class="card-title">Camada 2 — Orquestrador Hermes &amp; Agentes</h3>
+              </div>
+              <span class="card-time-chip">Inteligência</span>
+            </div>
+            <p class="card-desc">O <strong>Hermes</strong> coordena especialistas separados: um agente prepara os dados, outro gera previsões em faixas, outro detecta rampas críticas e o otimizador planeja baterias e despacho.</p>
+          </div>
+
+          <div class="feature-card accent-emerald seq-pending" data-step-card="3">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-emerald">🖥️</div>
+                <h3 class="card-title">Camada 3 — API &amp; Cockpit-SIN</h3>
+              </div>
+              <span class="card-time-chip">Operação</span>
+            </div>
+            <p class="card-desc">Um backend <strong>FastAPI</strong> serve os alertas e séries para o painel web em <strong>React</strong> (mapa do SIN, gráficos interativos e assistente conversacional) — fácil de manter e evoluir.</p>
+          </div>
+        </div>
+
+        <div class="slide-split-right">
+          <svg viewBox="0 0 600 390" aria-label="Arquitetura em três camadas do Cockpit-SIN e Hermes">
+            <!-- LAYER 1: DATA -->
+            <g class="diag-group" data-diag-step="1">
+              <rect x="24" y="14" width="552" height="96" rx="14" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+              <text x="42" y="36" fill="#0369a1" font-size="11.5" font-weight="900">CAMADA 1 · COLETA &amp; BASE REAL (ZERO-MOCK)</text>
+
+              <rect x="42" y="48" width="158" height="48" rx="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+              <text x="121" y="69" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="800">⚡ Dados Abertos ONS</text>
+              <text x="121" y="85" text-anchor="middle" fill="#475569" font-size="10">Carga, Solar, Eólica, Hidro</text>
+
+              <rect x="220" y="48" width="158" height="48" rx="10" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+              <text x="299" y="69" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="800">🌤️ Clima (ERA5 / Meteo)</text>
+              <text x="299" y="85" text-anchor="middle" fill="#475569" font-size="10">Vento, Radiação, Temperatura</text>
+
+              <rect x="398" y="48" width="160" height="48" rx="10" fill="#0f172a"/>
+              <text x="478" y="69" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">🗄️ Banco SQLite</text>
+              <text x="478" y="85" text-anchor="middle" fill="#cbd5e1" font-size="10">Séries &amp; Auditoria Local</text>
+            </g>
+
+            <!-- Flow Arrows 1 -> 2 -->
+            <g class="diag-group" data-diag-step="2">
+              <line x1="180" y1="110" x2="180" y2="138" stroke="#7c3aed" stroke-width="3" class="flow-line"/>
+              <line x1="300" y1="110" x2="300" y2="138" stroke="#7c3aed" stroke-width="3" class="flow-line"/>
+              <line x1="420" y1="110" x2="420" y2="138" stroke="#7c3aed" stroke-width="3" class="flow-line"/>
+
+              <!-- LAYER 2: HERMES -->
+              <rect x="24" y="140" width="552" height="114" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+              <text x="42" y="162" fill="#5b21b6" font-size="11.5" font-weight="900">CAMADA 2 · ORQUESTRADOR HERMES (MULTI-AGENTE)</text>
+
+              <rect x="42" y="174" width="122" height="64" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+              <text x="103" y="198" text-anchor="middle" fill="#5b21b6" font-size="11" font-weight="800">🔧 Preparo</text>
+              <text x="103" y="214" text-anchor="middle" fill="#475569" font-size="9.5">Limpa e alinha</text>
+              <text x="103" y="227" text-anchor="middle" fill="#475569" font-size="9.5">horários (N, NE, S, SE)</text>
+
+              <rect x="174" y="174" width="122" height="64" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+              <text x="235" y="198" text-anchor="middle" fill="#0284c7" font-size="11" font-weight="800">📈 Previsão IA</text>
+              <text x="235" y="214" text-anchor="middle" fill="#475569" font-size="9.5">Calcula faixas</text>
+              <text x="235" y="227" text-anchor="middle" fill="#475569" font-size="9.5">seguras P10–P90</text>
+
+              <rect x="306" y="174" width="122" height="64" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+              <text x="367" y="198" text-anchor="middle" fill="#e11d48" font-size="11" font-weight="800">🚨 Detector</text>
+              <text x="367" y="214" text-anchor="middle" fill="#475569" font-size="9.5">Sinaliza rampas</text>
+              <text x="367" y="227" text-anchor="middle" fill="#475569" font-size="9.5">críticas com 2h antes</text>
+
+              <rect x="438" y="174" width="120" height="64" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+              <text x="498" y="198" text-anchor="middle" fill="#059669" font-size="11" font-weight="800">🔋 Otimizador</text>
+              <text x="498" y="214" text-anchor="middle" fill="#475569" font-size="9.5">Sugere carga/uso</text>
+              <text x="498" y="227" text-anchor="middle" fill="#475569" font-size="9.5">de baterias e hidro</text>
+            </g>
+
+            <!-- Flow Arrows 2 -> 3 -->
+            <g class="diag-group" data-diag-step="3">
+              <line x1="210" y1="254" x2="210" y2="282" stroke="#059669" stroke-width="3" class="flow-line"/>
+              <line x1="390" y1="254" x2="390" y2="282" stroke="#059669" stroke-width="3" class="flow-line"/>
+
+              <!-- LAYER 3: COCKPIT -->
+              <rect x="24" y="284" width="552" height="92" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+              <text x="42" y="306" fill="#047857" font-size="11.5" font-weight="900">CAMADA 3 · INTERFACE &amp; APOIO AO OPERADOR</text>
+
+              <rect x="42" y="318" width="158" height="44" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+              <text x="121" y="338" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="800">⚙️ API FastAPI</text>
+              <text x="121" y="353" text-anchor="middle" fill="#475569" font-size="9.5">Rotas rápidas &amp; WebSocket</text>
+
+              <rect x="220" y="318" width="158" height="44" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+              <text x="299" y="338" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="800">🗺️ Cockpit React</text>
+              <text x="299" y="353" text-anchor="middle" fill="#475569" font-size="9.5">Gêmeo Digital &amp; Curvas SIN</text>
+
+              <rect x="398" y="318" width="160" height="44" rx="10" fill="#059669"/>
+              <text x="478" y="338" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">💬 Copiloto Hermes</text>
+              <text x="478" y="353" text-anchor="middle" fill="#d1fae5" font-size="9.5">Perguntas em linguagem natural</text>
+            </g>
+          </svg>
+          <div class="img-caption">Arquitetura modular: separação clara entre coleta de dados, agentes inteligentes e painel operacional.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SLIDE 6: SÍNTESE PARA MEIOS ENERGÉTICOS & SISTEMA AO VIVO        -->
+    <!-- ================================================================ -->
+    <section class="slide" data-slide="6" data-steps="3">
+      <div class="slide-header-row">
+        <div class="slide-header">
+          <div class="slide-tag">§ 5. Síntese &amp; Encerramento</div>
+          <h2 class="slide-title">Lições para <span class="highlight">Meios Energéticos</span></h2>
+          <p class="slide-subtitle">O que a Curva do Pato e a nossa arquitetura mostram sobre o futuro do setor elétrico brasileiro.</p>
+        </div>
+        <div class="seq-controls" data-seq-for="6">
+          <button class="seq-pill current" data-step="1">1. Paradigma</button>
+          <button class="seq-pill" data-step="2">2. Sinergia</button>
+          <button class="seq-pill" data-step="3">3. Arquitetura</button>
+          <button class="seq-btn-icon" data-action="toggle" title="Pausar / Continuar">⏸</button>
+          <button class="seq-btn-icon" data-action="replay" title="Reproduzir">↺</button>
+        </div>
+      </div>
+
+      <div class="slide-body">
+        <div class="slide-split-left">
+          <div class="feature-card accent-amber seq-pending" data-step-card="1">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-amber">⚡</div>
+                <h3 class="card-title">1. O Desafio Virou Potência e Rampa</h3>
+              </div>
+              <span class="card-time-chip">Conceito</span>
+            </div>
+            <p class="card-desc">Na transição energética, não basta ter <strong>energia sobrando</strong> às 12h. Precisamos de <strong>potência flexível</strong> para subir rápido às 18h sem perder a qualidade (60 Hz).</p>
+          </div>
+
+          <div class="feature-card accent-emerald seq-pending" data-step-card="2">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-emerald">🤝</div>
+                <h3 class="card-title">2. Nenhum Meio Energético Atua Sozinho</h3>
+              </div>
+              <span class="card-time-chip">Matriz</span>
+            </div>
+            <p class="card-desc"><strong>Solar e Eólica</strong> trazem energia limpa; <strong>Hidrelétricas, Baterias (BESS) e Transmissão</strong> garantem estabilidade e evitam desperdício (<em>curtailment</em>).</p>
+          </div>
+
+          <div class="feature-card accent-purple seq-pending" data-step-card="3">
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-icon icon-purple">🚀</div>
+                <h3 class="card-title">3. Arquitetura Digital a Favor da Operação</h3>
+              </div>
+              <span class="card-time-chip">Prática</span>
+            </div>
+            <p class="card-desc">Unir dados reais do ONS, previsão com margem e agentes modulares no <strong>Cockpit-SIN</strong> transforma um fenômeno complexo em decisões claras. <strong>Obrigado · Luiz, Mateus e Marcos!</strong></p>
+          </div>
+        </div>
+
+        <div class="slide-split-right" style="justify-content: space-between;">
+          <div class="cockpit-tabs" id="cockpitTabs">
+            <button class="cockpit-tab active" data-img="images/figura2_print_gemeo_digital.png" data-cap="Cockpit-SIN — Gêmeo Digital: Fluxos entre os subsistemas do SIN">🗺️ Gêmeo Digital SIN</button>
+            <button class="cockpit-tab" data-img="images/figura15_print_despacho_bess.png" data-cap="Cockpit-SIN — Despacho BESS: Bateria carregando e aliviando a rampa">🔋 Despacho BESS</button>
+            <button class="cockpit-tab" data-img="images/figura17_print_assistente_hermes.png" data-cap="Cockpit-SIN — Orquestrador & Assistente Hermes com dados reais">🤖 Assistente Hermes</button>
+          </div>
+
+          <div class="cockpit-frame">
+            <img id="cockpitShowcaseImg" src="images/figura2_print_gemeo_digital.png" alt="Tela real do Cockpit-SIN">
+          </div>
+
+          <div class="img-caption" id="cockpitShowcaseCap" style="margin-top: 8px;">
+            Cockpit-SIN — Gêmeo Digital: Fluxos entre os subsistemas do SIN
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bottom Bar -->
+  <footer class="bottom-bar">
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="slide-counter" id="slideCounter">
+      SLIDE 01 / 06 · <span style="color: var(--accent-cyan);">00:00 - 01:00</span>
+    </div>
+
+    <div class="hotkeys-bar">
+      <span><span class="hotkey">←</span> <span class="hotkey">→</span> Slide</span>
+      <span><span class="hotkey">S</span> Etapa</span>
+      <span><span class="hotkey">N</span> Roteiro</span>
+      <span><span class="hotkey">O</span> Grade</span>
+      <span><span class="hotkey">F</span> Tela Cheia</span>
+      <span><span class="hotkey">T</span> Timer</span>
+    </div>
+
+    <div class="nav-buttons">
+      <button class="btn-nav" id="btnPrev" title="Slide Anterior (Seta Esquerda)">❮</button>
+      <button class="btn-nav" id="btnNext" title="Próximo Slide (Seta Direita / Espaço)">❯</button>
+    </div>
+  </footer>
+
+  <!-- Speaker Notes Drawer -->
+  <aside class="speaker-drawer" id="speakerDrawer">
+    <div class="drawer-header">
+      <div class="drawer-title">🎤 Roteiro de Fala · 10 Minutos</div>
+      <button class="btn-ctrl" id="btnCloseNotes" style="padding: 4px 8px;">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <h4 id="notesSlideTag">SLIDE 1 DE 6</h4>
+        <span style="font-family: var(--font-mono); font-size: 12px; color: var(--accent-cyan); font-weight: 700;" id="notesTiming">00:00 - 01:00</span>
+      </div>
+      <div class="speech-script" id="speechScriptContent"></div>
+      <div class="speech-tip" id="speechTipContent"></div>
+    </div>
+  </aside>
+
+  <!-- Overview Grid Modal -->
+  <div class="overview-modal" id="overviewModal">
+    <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto 22px auto;">
+      <div>
+        <h3 style="font-size: 20px; font-weight: 900; color: var(--text-main);">Visão Geral — 6 Slides (10 Minutos)</h3>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 2px;">Meios Energéticos · Grupo: Luiz, Mateus e Marcos</p>
+      </div>
+      <button class="btn-ctrl" id="btnCloseOverview">Fechar Grade (O ou ESC)</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DADOS DE ROTEIRO (6 SLIDES · 10 MINUTOS)
+    // =========================================================================
+    const SPEECH_DATA = [
+      {
+        slide: 1,
+        title: "Capa & Abertura",
+        desc: "Apresentação do grupo (Luiz, Mateus e Marcos) e loop visual do sistema funcionando.",
+        timing: "00:00 - 01:00 (1m00s)",
+        script: "Bom dia a todos! Nosso grupo é formado por Luiz, Mateus e Marcos, e hoje vamos apresentar um tema central da disciplina de Meios Energéticos: a Curva do Pato no Sistema Interligado Nacional.\n\nEnquanto vocês observam a animação funcionando na tela — com geração solar, eólica, hidrelétrica e baterias alimentando o consumo ao longo das 24 horas —, nosso objetivo é explicar de forma simples por que o entardecer se tornou o momento mais desafiador da nossa matriz e mostrar rapidamente a arquitetura do sistema que construímos para prever e apoiar essa operação.",
+        tip: "Deixe a animação em loop rodar na tela enquanto apresenta os nomes do grupo e dá boas-vindas à turma."
+      },
+      {
+        slide: 2,
+        title: "O que é a Curva do Pato?",
+        desc: "Animação sequencial (~6s por etapa) seguida de contexto explicando Demanda, Barriga e Pescoço.",
+        timing: "01:00 - 03:00 (2m00s)",
+        script: "Vamos entender a Curva do Pato passo a passo, acompanhando a animação no gráfico:\n\n[Etapa 1 — Demanda] Primeiro aparece a linha azul: é o consumo total do país nas 24h, que sobe ao longo do dia e tem seu pico no começo da noite.\n\n[Etapa 2 — Barriga] Entre 10h e 15h, entra forte a energia solar. Ela atende boa parte desse consumo e derruba a chamada carga líquida, formando a 'barriga do pato'. Quando sobra energia demais nessa janela, o operador precisa até cortar geração limpa (curtailment).\n\n[Etapa 3 — Pescoço] Entre 17h e 19h acontece o choque: o sol vai embora rápido bem na hora em que as pessoas chegam em casa e ligam chuveiro, iluminação e ar-condicionado. Essa subida íngreme é o 'pescoço do pato'.\n\n[Etapa 4 — Síntese] Resumindo na fórmula: Carga Líquida é tudo o que sobra da demanda depois de descontar o sol e o vento.",
+        tip: "A cada ~6 segundos a curva desenha primeiro e o card de contexto destaca logo em seguida. Você também pode clicar nas pílulas 1–4 no topo se quiser avançar no seu próprio ritmo."
+      },
+      {
+        slide: 3,
+        title: "Meios Energéticos: Energia vs. Potência",
+        desc: "Papel complementar de Solar/Eólica, Hidrelétricas/BESS, Termelétricas e SIN.",
+        timing: "03:00 - 05:00 (2m00s)",
+        script: "Conectando direto com Meios Energéticos: por que a Curva do Pato dá tanto trabalho se temos bastante energia?\n\n[Etapa 1] Solar e eólica entregam muita ENERGIA (megawatt-hora) barata e limpa, mas dependem do clima e praticamente não têm inércia física para segurar oscilações instantâneas.\n\n[Etapa 2] Quem segura a rampa das 18h são os meios flexíveis — principalmente hidrelétricas com reservatório e baterias (BESS). Eles entregam POTÊNCIA rápida (megawatt) e mantêm a frequência da rede estável em 60 Hz.\n\n[Etapa 3] Além disso, o SIN interliga as quatro regiões do país para diluir nuvens e ventos locais. Quando falta água ou capacidade de transmissão, entram as termelétricas como retaguarda firme, porém a um custo muito maior. Energia é volume; potência é velocidade na hora certa!",
+        tip: "Reforce a distinção clássica da disciplina: Energia (MWh) vs. Potência (MW) e o papel da inércia."
+      },
+      {
+        slide: 4,
+        title: "Por que Prever a Rampa Importa?",
+        desc: "Risco da média única, assimetria de custos (blecaute vs curtailment) e ação com BESS.",
+        timing: "05:00 - 06:45 (1m45s)",
+        script: "Se a rampa das 18h é tão crítica, como o operador se prepara?\n\n[Etapa 1] Prever apenas um número médio é arriscado: uma frente fria ou passagem de nuvens pode derrubar a geração bem na hora crítica.\n\n[Etapa 2] O custo do erro é assimétrico: errar para menos ameaça a frequência da rede e obriga ligar térmicas caras de emergência; errar para mais gera corte de energia limpa (curtailment).\n\n[Etapa 3] Por isso trabalhamos com faixas prováveis de segurança — mínimo, esperado e máximo — combinadas com despacho de baterias (BESS): carregamos na barriga solar do meio-dia e descarregamos no pescoço do pato às 18h, reduzindo quase pela metade o custo de reserva operacional no nosso estudo.",
+        tip: "Destaque o ciclo da bateria: absorve energia barata às 12h para entregar potência valiosa às 18h."
+      },
+      {
+        slide: 5,
+        title: "Arquitetura da Solução",
+        desc: "Estrutura em 3 camadas: Dados ONS/Clima → Orquestrador Hermes → Cockpit-SIN.",
+        timing: "06:45 - 08:30 (1m45s)",
+        script: "Entrando um pouco na arquitetura do sistema que desenvolvemos para resolver esse problema, organizamos tudo em três camadas bem limpas:\n\n[Etapa 1 — Dados] Na base, agentes automáticos coletam séries reais do ONS e variáveis meteorológicas, salvando tudo em um banco local SQLite com política Zero-Mock, sem números inventados.\n\n[Etapa 2 — Orquestrador Hermes] No meio, o Hermes coordena agentes especialistas com funções separadas: preparo de dados, previsão por faixas, detector de rampas críticas e otimizador de baterias. Separar em agentes facilita testar, auditar e expandir para todo o Brasil.\n\n[Etapa 3 — Cockpit-SIN] No topo, uma API FastAPI entrega tudo para o painel web em React, onde o operador enxerga o mapa do sistema e pode até tirar dúvidas com o copiloto de IA.",
+        tip: "Mostre como a arquitetura modular em 3 camadas espelha o fluxo real: dado físico -> modelo/agente -> decisão humana."
+      },
+      {
+        slide: 6,
+        title: "Síntese & Lições para Meios Energéticos",
+        desc: "Fechamento da disciplina + telas reais do Cockpit-SIN em funcionamento.",
+        timing: "08:30 - 10:00 (1m30s)",
+        script: "Para fechar em três grandes lições para Meios Energéticos:\n\n1) A transição energética deslocou o gargalo do volume total de energia para a flexibilidade e potência na hora da rampa.\n\n2) Nenhum meio energético funciona isolado: solar e eólica precisam caminhar junto com hidrelétricas, baterias, transmissão robusta e despacho coordenado.\n\n3) Arquiteturas digitais simples, modulares e baseadas em dados reais — como o Cockpit-SIN que vocês veem nas telas ao lado — ajudam a operar uma matriz cada vez mais limpa com segurança e menor custo.\n\nEm nome do grupo — Luiz, Mateus e Marcos — agradecemos a atenção e abrimos para perguntas!",
+        tip: "Você pode clicar nas abas acima da imagem (Gêmeo Digital, Despacho BESS, Assistente Hermes) para mostrar rapidamente o software real."
+      }
+    ];
+
+    // =========================================================================
+    // 2. ESTADO GERAL & CONSTANTES DE TEMPO (10 MINUTOS · 600s)
+    // =========================================================================
+    const TOTAL_SECONDS = 10 * 60;
+    const STEP_INTERVAL_MS = 6000; // 6 segundos (entre 5s e 7s)
+    const CONTEXT_DELAY_MS = 750;  // Animação visual primeiro, contexto logo após
+    const slideTargetElapsedSeconds = [0, 60, 180, 300, 405, 510];
+
+    let currentSlide = 1;
+    const totalSlides = 6;
+    const slides = document.querySelectorAll('.slide');
+
+    const slideCounter = document.getElementById('slideCounter');
+    const progressFill = document.getElementById('progressFill');
+    const btnPrev = document.getElementById('btnPrev');
+    const btnNext = document.getElementById('btnNext');
+
+    const speakerDrawer = document.getElementById('speakerDrawer');
+    const btnNotes = document.getElementById('btnNotes');
+    const btnCloseNotes = document.getElementById('btnCloseNotes');
+    const notesSlideTag = document.getElementById('notesSlideTag');
+    const notesTiming = document.getElementById('notesTiming');
+    const speechScriptContent = document.getElementById('speechScriptContent');
+    const speechTipContent = document.getElementById('speechTipContent');
+
+    const overviewModal = document.getElementById('overviewModal');
+    const overviewGrid = document.getElementById('overviewGrid');
+    const btnOverview = document.getElementById('btnOverview');
+    const btnCloseOverview = document.getElementById('btnCloseOverview');
+    const btnFullscreen = document.getElementById('btnFullscreen');
+
+    // Timer state
+    let totalSecondsRemaining = TOTAL_SECONDS;
+    let timerInterval = null;
+    let timerRunning = false;
+    const timerDisplay = document.getElementById('timerDisplay');
+    const timerPace = document.getElementById('timerPace');
+    const timerDot = document.getElementById('timerDot');
+    const timerWidget = document.getElementById('timerWidget');
+
+    // Sequential stepper state
+    let seqAutoTimer = null;
+    let seqContextTimer = null;
+    let seqCurrentStep = 1;
+    let seqPaused = false;
+
+    // =========================================================================
+    // 3. ANIMAÇÃO CONTÍNUA EM LOOP DA CAPA (SLIDE 1)
+    // =========================================================================
+    const coverClock = document.getElementById('coverClock');
+    const coverRegimePill = document.getElementById('coverRegimePill');
+    const coverScanLine = document.getElementById('coverScanLine');
+    const coverScanDot = document.getElementById('coverScanDot');
+    const coverScanDotOuter = document.getElementById('coverScanDotOuter');
+    const coverSunIcon = document.getElementById('coverSunIcon');
+    const coverFlowSolar = document.getElementById('coverFlowSolar');
+    const coverFlowHydro = document.getElementById('coverFlowHydro');
+    const coverBattFill = document.getElementById('coverBattFill');
+    const coverSolarTag = document.getElementById('coverSolarTag');
+    const coverHydroTag = document.getElementById('coverHydroTag');
+    const coverLoadTag = document.getElementById('coverLoadTag');
+    const coverDuckPath = document.getElementById('coverDuckPath');
+    const coverDuckLength = coverDuckPath ? coverDuckPath.getTotalLength() : 0;
+
+    let coverLoopId = null;
+    let coverStartTime = null;
+    const COVER_CYCLE_MS = 12000;
+
+    function animateCoverLoop(ts) {
+      if (currentSlide !== 1) {
+        coverLoopId = null;
+        return;
+      }
+      if (!coverStartTime) coverStartTime = ts;
+      const progress = ((ts - coverStartTime) % COVER_CYCLE_MS) / COVER_CYCLE_MS;
+      let hourFloat = progress * 24;
+
+      // Move cursor along the exact SVG Duck Curve path and derive exact hour from x
+      if (coverDuckPath && coverDuckLength > 0) {
+        const pt = coverDuckPath.getPointAtLength(progress * coverDuckLength);
+        hourFloat = Math.max(0, Math.min(24, ((pt.x - 48) / 448) * 24));
+        coverScanLine.setAttribute('x1', pt.x);
+        coverScanLine.setAttribute('x2', pt.x);
+        coverScanDot.setAttribute('cx', pt.x);
+        coverScanDot.setAttribute('cy', pt.y);
+        coverScanDotOuter.setAttribute('cx', pt.x);
+        coverScanDotOuter.setAttribute('cy', pt.y);
+      }
+
+      const hourInt = Math.floor(hourFloat) % 24;
+      const minsInt = Math.floor((hourFloat - Math.floor(hourFloat)) * 60);
+      const minsDisplay = minsInt < 30 ? '00' : '30';
+
+      if (coverClock) {
+        coverClock.textContent = `${String(hourInt).padStart(2, '0')}:${minsDisplay} BRT`;
+      }
+
+      // Update lively indicators by time of day
+      if (hourFloat >= 9.5 && hourFloat < 15.5) {
+        coverRegimePill.textContent = '☀️ Barriga do Pato (Sol Alto)';
+        coverRegimePill.className = 'live-regime-pill pill-amber';
+        coverSunIcon.style.opacity = '1';
+        coverFlowSolar.style.opacity = '1';
+        coverFlowHydro.style.opacity = '0.35';
+        coverBattFill.setAttribute('width', '28');
+        coverBattFill.setAttribute('fill', '#10b981');
+        coverSolarTag.textContent = 'Gerando no máximo!';
+        coverHydroTag.textContent = 'Carregando BESS';
+        coverLoadTag.textContent = 'Carga diurna';
+      } else if (hourFloat >= 15.5 && hourFloat < 20.5) {
+        coverRegimePill.textContent = '⚡ Pescoço do Pato (Rampa!)';
+        coverRegimePill.className = 'live-regime-pill';
+        coverRegimePill.style.background = '#ffe4e6';
+        coverRegimePill.style.color = '#be123c';
+        coverRegimePill.style.border = '1px solid #fda4af';
+        coverSunIcon.style.opacity = hourFloat < 18 ? '0.45' : '0.18';
+        coverFlowSolar.style.opacity = hourFloat < 18 ? '0.4' : '0.1';
+        coverFlowHydro.style.opacity = '1';
+        coverBattFill.setAttribute('width', '14');
+        coverBattFill.setAttribute('fill', '#f59e0b');
+        coverSolarTag.textContent = 'Pôr do sol rápido';
+        coverHydroTag.textContent = 'Despachando rampa!';
+        coverLoadTag.textContent = 'Pico das famílias!';
+      } else {
+        coverRegimePill.textContent = '🌙 Operação Estável';
+        coverRegimePill.className = 'live-regime-pill pill-cyan';
+        coverRegimePill.style.background = '';
+        coverRegimePill.style.color = '';
+        coverRegimePill.style.border = '';
+        coverSunIcon.style.opacity = '0.42';
+        coverFlowSolar.style.opacity = '0.12';
+        coverFlowHydro.style.opacity = '0.65';
+        coverBattFill.setAttribute('width', '22');
+        coverBattFill.setAttribute('fill', '#10b981');
+        coverSolarTag.textContent = 'Sem sol (0 MW)';
+        coverHydroTag.textContent = 'Reserva girante';
+        coverLoadTag.textContent = 'Base noturna';
+      }
+
+      coverLoopId = requestAnimationFrame(animateCoverLoop);
+    }
+
+    function ensureCoverAnimation() {
+      if (currentSlide === 1 && !coverLoopId) {
+        coverStartTime = null;
+        coverLoopId = requestAnimationFrame(animateCoverLoop);
+      }
+    }
+
+    // =========================================================================
+    // 4. SEQUENCIADOR DIDÁTICO (SLIDES 2 A 6 · ANIMAÇÃO -> CONTEXTO · 6s)
+    // =========================================================================
+    function clearSeqTimers() {
+      if (seqAutoTimer) {
+        clearTimeout(seqAutoTimer);
+        seqAutoTimer = null;
+      }
+      if (seqContextTimer) {
+        clearTimeout(seqContextTimer);
+        seqContextTimer = null;
+      }
+    }
+
+    function resetDuckSvg() {
+      ['duckDemandPath', 'duckSolarPath', 'duckNetBellyPath', 'duckNetNeckPath'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          const len = Math.ceil(el.getTotalLength());
+          el.style.transition = 'none';
+          el.style.strokeDasharray = `${len}`;
+          el.style.strokeDashoffset = `${len}`;
+          el.classList.remove('drawn');
+          void el.getBoundingClientRect();
+          el.style.transition = '';
+        }
+      });
+      ['duckStage2Zone', 'duckStage3Zone', 'duckStage4Wind',
+       'duckCallout1', 'duckCallout2', 'duckCallout3', 'duckCallout4'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.remove('visible');
+      });
+    }
+
+    function drawDuckPath(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.classList.add('drawn');
+      el.style.strokeDashoffset = '0';
+    }
+
+    function applyVisualStage(slideNum, step) {
+      if (slideNum === 2) {
+        // Animações visuais do gráfico sequencial da Curva do Pato (primeiro o desenho)
+        if (step >= 1) {
+          drawDuckPath('duckDemandPath');
+        }
+        if (step >= 2) {
+          document.getElementById('duckStage2Zone')?.classList.add('visible');
+          drawDuckPath('duckSolarPath');
+          drawDuckPath('duckNetBellyPath');
+        }
+        if (step >= 3) {
+          document.getElementById('duckStage3Zone')?.classList.add('visible');
+          drawDuckPath('duckNetNeckPath');
+        }
+        if (step >= 4) {
+          document.getElementById('duckStage4Wind')?.classList.add('visible');
+        }
+      } else {
+        // Para Slides 3, 4, 5: ilumina as camadas do diagrama SVG até a etapa atual
+        const slideEl = document.querySelector(`.slide[data-slide="${slideNum}"]`);
+        if (!slideEl) return;
+        slideEl.querySelectorAll('.diag-group').forEach((grp) => {
+          const s = Number(grp.dataset.diagStep || 1);
+          grp.classList.toggle('visible', s <= step);
+          grp.classList.toggle('focused', s === step);
+        });
+
+        // Para Slide 6: sincroniza a aba real do Cockpit com a etapa se estiver no ciclo automático
+        if (slideNum === 6 && !cockpitManualLock) {
+          const tabs = slideEl.querySelectorAll('.cockpit-tab');
+          const idx = Math.min(step - 1, tabs.length - 1);
+          if (tabs[idx]) selectCockpitTab(tabs[idx], false);
+        }
+      }
+    }
+
+    function applyContextStage(slideNum, step) {
+      const slideEl = document.querySelector(`.slide[data-slide="${slideNum}"]`);
+      if (!slideEl) return;
+
+      // Para Slide 2, mostra as legendas contextuais do gráfico logo após o desenho
+      if (slideNum === 2) {
+        [1, 2, 3, 4].forEach((n) => {
+          document.getElementById(`duckCallout${n}`)?.classList.toggle('visible', step >= n);
+        });
+      }
+
+      slideEl.querySelectorAll('[data-step-card]').forEach((card) => {
+        const cardStep = Number(card.dataset.stepCard);
+        card.classList.remove('seq-pending', 'seq-active', 'seq-done');
+        if (cardStep < step) {
+          card.classList.add('seq-done');
+        } else if (cardStep === step) {
+          card.classList.add('seq-active');
+        } else {
+          card.classList.add('seq-pending');
+        }
+      });
+    }
+
+    function updateStepPills(slideNum, step) {
+      const bar = document.querySelector(`.seq-controls[data-seq-for="${slideNum}"]`);
+      if (!bar) return;
+      bar.querySelectorAll('.seq-pill').forEach((pill) => {
+        const pStep = Number(pill.dataset.step);
+        pill.classList.remove('current', 'done');
+        if (pStep === step) pill.classList.add('current');
+        else if (pStep < step) pill.classList.add('done');
+      });
+      const toggleBtn = bar.querySelector('[data-action="toggle"]');
+      if (toggleBtn) toggleBtn.textContent = seqPaused ? '▶' : '⏸';
+    }
+
+    function scheduleNextStep(slideNum, maxSteps) {
+      clearTimeout(seqAutoTimer);
+      if (seqPaused || seqCurrentStep >= maxSteps) return;
+      seqAutoTimer = setTimeout(() => {
+        if (currentSlide === slideNum && !seqPaused && seqCurrentStep < maxSteps) {
+          runStep(slideNum, seqCurrentStep + 1, maxSteps, true);
+        }
+      }, STEP_INTERVAL_MS);
+    }
+
+    function runStep(slideNum, step, maxSteps, useContextDelay = true) {
+      seqCurrentStep = step;
+      updateStepPills(slideNum, step);
+
+      // 1) Anima o elemento visual primeiro
+      applyVisualStage(slideNum, step);
+
+      // 2) Logo em seguida exibe/destaca o contexto correspondente
+      clearTimeout(seqContextTimer);
+      const delay = useContextDelay ? CONTEXT_DELAY_MS : 180;
+      seqContextTimer = setTimeout(() => {
+        if (currentSlide === slideNum) {
+          applyContextStage(slideNum, step);
+        }
+      }, delay);
+
+      // 3) Agenda próxima etapa após 6 segundos
+      scheduleNextStep(slideNum, maxSteps);
+    }
+
+    function startSlideSequence(slideNum) {
+      clearSeqTimers();
+      const slideEl = document.querySelector(`.slide[data-slide="${slideNum}"]`);
+      if (!slideEl) return;
+      const maxSteps = Number(slideEl.dataset.steps || 1);
+      if (maxSteps <= 1) return;
+
+      seqPaused = false;
+      cockpitManualLock = false;
+      if (slideNum === 2) resetDuckSvg();
+
+      // Zera cards antes de iniciar a etapa 1
+      applyContextStage(slideNum, 0);
+      runStep(slideNum, 1, maxSteps, true);
+    }
+
+    // =========================================================================
+    // 5. SLIDE 6: ALTERNÂNCIA DE TELAS REAIS DO COCKPIT-SIN
+    // =========================================================================
+    let cockpitManualLock = false;
+    const cockpitImg = document.getElementById('cockpitShowcaseImg');
+    const cockpitCap = document.getElementById('cockpitShowcaseCap');
+
+    function selectCockpitTab(tabEl, isManual = true) {
+      if (isManual) cockpitManualLock = true;
+      document.querySelectorAll('.cockpit-tab').forEach((t) => t.classList.remove('active'));
+      tabEl.classList.add('active');
+      if (cockpitImg && tabEl.dataset.img) cockpitImg.src = tabEl.dataset.img;
+      if (cockpitCap && tabEl.dataset.cap) cockpitCap.textContent = tabEl.dataset.cap;
+    }
+
+    document.querySelectorAll('.cockpit-tab').forEach((tab) => {
+      tab.addEventListener('click', () => selectCockpitTab(tab, true));
+    });
+
+    // Wire up sequence controls & clickable cards
+    document.querySelectorAll('.seq-controls').forEach((ctrl) => {
+      const slideNum = Number(ctrl.dataset.seqFor);
+      const slideEl = document.querySelector(`.slide[data-slide="${slideNum}"]`);
+      const maxSteps = Number(slideEl?.dataset.steps || 1);
+
+      ctrl.querySelectorAll('.seq-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const targetStep = Number(pill.dataset.step);
+          clearSeqTimers();
+          if (slideNum === 2 && targetStep < seqCurrentStep) {
+            resetDuckSvg();
+          }
+          runStep(slideNum, targetStep, maxSteps, false);
+        });
+      });
+
+      const toggleBtn = ctrl.querySelector('[data-action="toggle"]');
+      toggleBtn?.addEventListener('click', () => {
+        seqPaused = !seqPaused;
+        updateStepPills(slideNum, seqCurrentStep);
+        if (!seqPaused) {
+          scheduleNextStep(slideNum, maxSteps);
+        } else {
+          clearTimeout(seqAutoTimer);
+        }
+      });
+
+      const replayBtn = ctrl.querySelector('[data-action="replay"]');
+      replayBtn?.addEventListener('click', () => {
+        startSlideSequence(slideNum);
+      });
+    });
+
+    document.querySelectorAll('[data-step-card]').forEach((card) => {
+      card.addEventListener('click', () => {
+        const parentSlide = card.closest('.slide');
+        if (!parentSlide) return;
+        const slideNum = Number(parentSlide.dataset.slide);
+        const maxSteps = Number(parentSlide.dataset.steps || 1);
+        const targetStep = Number(card.dataset.stepCard);
+        clearSeqTimers();
+        if (slideNum === 2 && targetStep < seqCurrentStep) {
+          resetDuckSvg();
+        }
+        runStep(slideNum, targetStep, maxSteps, false);
+      });
+    });
+
+    // =========================================================================
+    // 6. NAVEGAÇÃO ENTRE SLIDES, TIMER E ATALHOS
+    // =========================================================================
+    function updateSlide(targetIndex) {
+      if (targetIndex < 1) targetIndex = 1;
+      if (targetIndex > totalSlides) targetIndex = totalSlides;
+      currentSlide = targetIndex;
+
+      slides.forEach((slide, idx) => {
+        const slideNum = idx + 1;
+        slide.scrollTop = 0;
+        slide.classList.remove('active', 'prev');
+        if (slideNum === currentSlide) slide.classList.add('active');
+        else if (slideNum < currentSlide) slide.classList.add('prev');
+      });
+
+      const percent = (currentSlide / totalSlides) * 100;
+      progressFill.style.width = `${percent}%`;
+
+      const data = SPEECH_DATA[currentSlide - 1];
+      slideCounter.innerHTML = `SLIDE ${String(currentSlide).padStart(2, '0')} / ${String(totalSlides).padStart(2, '0')} · <span style="color: var(--accent-cyan);">${data.timing}</span>`;
+
+      btnPrev.disabled = currentSlide === 1;
+      btnNext.disabled = currentSlide === totalSlides;
+
+      notesSlideTag.innerText = `SLIDE ${currentSlide} DE ${totalSlides} — ${data.title.toUpperCase()}`;
+      notesTiming.innerText = data.timing;
+      speechScriptContent.innerHTML = data.script.replace(/\n\n/g, '<br><br>');
+      speechTipContent.innerHTML = `<strong>Dica para a apresentação:</strong> ${data.tip}`;
+
+      document.querySelectorAll('.overview-card').forEach((card, idx) => {
+        card.classList.toggle('active', idx + 1 === currentSlide);
+      });
+
+      if (currentSlide === 1) {
+        clearSeqTimers();
+        ensureCoverAnimation();
+      } else {
+        startSlideSequence(currentSlide);
+      }
+
+      checkPace();
+    }
+
+    function checkPace() {
+      if (!timerRunning && totalSecondsRemaining === TOTAL_SECONDS) return;
+      const elapsed = TOTAL_SECONDS - totalSecondsRemaining;
+      const target = slideTargetElapsedSeconds[currentSlide - 1];
+      const diff = elapsed - target;
+
+      if (diff > 35) {
+        timerPace.innerText = 'Acelerar';
+        timerPace.style.color = 'var(--accent-rose)';
+        timerDot.style.background = 'var(--accent-rose)';
+      } else if (diff < -35) {
+        timerPace.innerText = 'Com Folga';
+        timerPace.style.color = 'var(--accent-cyan)';
+        timerDot.style.background = 'var(--accent-cyan)';
+      } else {
+        timerPace.innerText = 'No Ritmo';
+        timerPace.style.color = 'var(--accent-emerald)';
+        timerDot.style.background = 'var(--accent-emerald)';
+      }
+    }
+
+    function toggleTimer() {
+      if (timerRunning) {
+        clearInterval(timerInterval);
+        timerRunning = false;
+        timerDot.style.opacity = '0.45';
+      } else {
+        timerRunning = true;
+        timerDot.style.opacity = '1';
+        timerInterval = setInterval(() => {
+          if (totalSecondsRemaining > 0) {
+            totalSecondsRemaining--;
+            const mins = Math.floor(totalSecondsRemaining / 60);
+            const secs = totalSecondsRemaining % 60;
+            timerDisplay.innerText = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+            checkPace();
+          } else {
+            clearInterval(timerInterval);
+            timerRunning = false;
+            timerDisplay.innerText = '00:00';
+            timerPace.innerText = 'Tempo Encerrado';
+            timerPace.style.color = 'var(--accent-rose)';
+          }
+        }, 1000);
+      }
+    }
+
+    function resetTimer() {
+      clearInterval(timerInterval);
+      timerRunning = false;
+      totalSecondsRemaining = TOTAL_SECONDS;
+      timerDisplay.innerText = '10:00';
+      timerPace.innerText = 'Pronto';
+      timerPace.style.color = 'var(--accent-emerald)';
+      timerDot.style.background = 'var(--accent-emerald)';
+      timerDot.style.opacity = '1';
+    }
+
+    function toggleNotes() {
+      speakerDrawer.classList.toggle('open');
+      btnNotes.classList.toggle('active');
+    }
+
+    function toggleOverview() {
+      overviewModal.classList.toggle('open');
+      btnOverview.classList.toggle('active');
+    }
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else if (document.exitFullscreen) {
+        document.exitFullscreen();
+      }
+    }
+
+    // Build Overview Cards
+    SPEECH_DATA.forEach((item) => {
+      const card = document.createElement('div');
+      card.className = `overview-card ${item.slide === currentSlide ? 'active' : ''}`;
+      card.innerHTML = `
+        <div class="overview-card-num">SLIDE ${String(item.slide).padStart(2, '0')} · ${item.timing}</div>
+        <div class="overview-card-title">${item.title}</div>
+        <div class="overview-card-desc">${item.desc}</div>
+      `;
+      card.addEventListener('click', () => {
+        updateSlide(item.slide);
+        toggleOverview();
+      });
+      overviewGrid.appendChild(card);
+    });
+
+    btnPrev.addEventListener('click', () => updateSlide(currentSlide - 1));
+    btnNext.addEventListener('click', () => updateSlide(currentSlide + 1));
+    btnNotes.addEventListener('click', toggleNotes);
+    btnCloseNotes.addEventListener('click', toggleNotes);
+    btnOverview.addEventListener('click', toggleOverview);
+    btnCloseOverview.addEventListener('click', toggleOverview);
+    btnFullscreen.addEventListener('click', toggleFullscreen);
+    timerWidget.addEventListener('click', toggleTimer);
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
+        e.preventDefault();
+        updateSlide(currentSlide + 1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault();
+        updateSlide(currentSlide - 1);
+      } else if (e.key === 's' || e.key === 'S') {
+        const slideEl = document.querySelector(`.slide[data-slide="${currentSlide}"]`);
+        const maxSteps = Number(slideEl?.dataset.steps || 1);
+        if (maxSteps > 1) {
+          clearSeqTimers();
+          const nextStep = seqCurrentStep < maxSteps ? seqCurrentStep + 1 : 1;
+          if (currentSlide === 2 && nextStep === 1) resetDuckSvg();
+          runStep(currentSlide, nextStep, maxSteps, false);
+        }
+      } else if (e.key === 'n' || e.key === 'N') {
+        toggleNotes();
+      } else if (e.key === 'o' || e.key === 'O') {
+        toggleOverview();
+      } else if (e.key === 'f' || e.key === 'F') {
+        toggleFullscreen();
+      } else if (e.key === 't' || e.key === 'T') {
+        toggleTimer();
+      } else if (e.key === 'r' || e.key === 'R') {
+        resetTimer();
+      } else if (e.key === 'Escape') {
+        if (overviewModal.classList.contains('open')) toggleOverview();
+        if (speakerDrawer.classList.contains('open')) toggleNotes();
+      }
+    });
+
+    // Touch Swipe Support
+    let touchStartX = 0;
+    document.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    document.addEventListener('touchend', (e) => {
+      const touchEndX = e.changedTouches[0].screenX;
+      if (touchStartX - touchEndX > 50) updateSlide(currentSlide + 1);
+      else if (touchEndX - touchStartX > 50) updateSlide(currentSlide - 1);
+    }, { passive: true });
+
+    // Initialize Slide 1
+    updateSlide(1);
+  </script>
+</body>
+</html>

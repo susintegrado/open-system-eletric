@@ -1,0 +1,192 @@
+{
+  "source": "ONS Dados Abertos, disponibilidade_usina",
+  "dataset_url": "https://dados.ons.org.br/dataset/disponibilidade_usina",
+  "retrieval_scope": "2023-2026",
+  "retrieved_at": "2026-10-11T01:29:09.957702Z",
+  "files": [
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_01.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_01.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_02.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_02.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_03.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_03.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_04.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_04.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_05.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_05.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_06.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_06.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_07.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_07.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_08.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_08.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_09.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_09.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_10.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_10.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_11.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_11.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2023_12.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2023_12.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_01.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_01.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_02.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_02.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_03.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_03.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_04.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_04.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_05.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_05.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_06.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_06.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_07.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_07.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_08.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_08.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_09.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_09.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_10.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_10.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_11.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_11.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2024_12.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2024_12.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_01.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_01.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_02.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_02.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_03.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_03.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_04.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_04.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_05.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_05.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_06.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_06.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_07.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_07.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_08.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_08.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_09.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_09.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_10.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_10.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_11.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_11.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2025_12.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2025_12.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_01.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_01.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_02.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_02.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_03.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_03.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_04.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_04.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_05.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_05.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_06.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_06.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_07.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_07.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_08.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_08.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_09.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_09.parquet"
+    },
+    {
+      "file": "DISPONIBILIDADE_USINA_2026_10.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/disponibilidade_usina_ho/DISPONIBILIDADE_USINA_2026_10.parquet"
+    }
+  ]
+}

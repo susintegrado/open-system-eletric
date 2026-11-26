@@ -1,0 +1,24 @@
+{
+  "source": "ONS Dados Abertos, cmo-semi-horario",
+  "dataset_url": "https://dados.ons.org.br/dataset/cmo-semi-horario",
+  "retrieval_scope": "2023-2026",
+  "retrieved_at": "2026-10-11T01:28:40.954275Z",
+  "files": [
+    {
+      "file": "CMO_SEMIHORARIO_2023.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2023.parquet"
+    },
+    {
+      "file": "CMO_SEMIHORARIO_2024.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2024.parquet"
+    },
+    {
+      "file": "CMO_SEMIHORARIO_2025.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2025.parquet"
+    },
+    {
+      "file": "CMO_SEMIHORARIO_2026.parquet",
+      "source_url": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2026.parquet"
+    }
+  ]
+}

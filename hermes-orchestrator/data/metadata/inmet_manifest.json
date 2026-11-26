@@ -1,0 +1,42 @@
+{
+  "source": "INMET BDMEP estações automáticas",
+  "base_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos",
+  "user_agent_note": "WAF exige UA navegador",
+  "retrieved_at": "2026-10-11T16:58:19Z",
+  "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "files": [
+    {
+      "year": 2023,
+      "file": "inmet_bdmep_2023.zip",
+      "bytes": 107069252,
+      "ok": true,
+      "source_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2023.zip"
+    },
+    {
+      "year": 2024,
+      "file": "inmet_bdmep_2024.zip",
+      "bytes": 102772199,
+      "ok": true,
+      "source_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2024.zip"
+    },
+    {
+      "year": 2025,
+      "file": "inmet_bdmep_2025.zip",
+      "bytes": 90898634,
+      "ok": true,
+      "source_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2025.zip"
+    },
+    {
+      "year": 2026,
+      "file": "inmet_bdmep_2026.zip",
+      "bytes": 136911232,
+      "ok": true,
+      "source_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2026.zip"
+    }
+  ]
+}

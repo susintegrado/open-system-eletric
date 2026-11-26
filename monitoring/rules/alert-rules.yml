@@ -1,0 +1,58 @@
+# Alert rules for Hermes Orchestrator — Prometheus
+# Mounted at /etc/prometheus/rules/ via docker-compose
+groups:
+  - name: hermes-orchestrator
+    rules:
+      - alert: HermesAPIHighErrorRate
+        expr: rate(http_requests_total{status=~"5.."}[5m]) > 0.05
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Hermes API high 5xx error rate"
+          description: "5xx rate is {{ $value }} over last 5m"
+
+      - alert: HermesAPIDown
+        expr: up{job="hermes-api"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Hermes API is down"
+          description: "Prometheus cannot scrape hermes-api"
+
+      - alert: HermesAPILatencyHigh
+        expr: histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket[5m])) by (le)) > 3
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "P95 latency above 3s"
+          description: "P95 request latency is {{ $value }}s"
+
+      - alert: RedisDown
+        expr: redis_up == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Redis unavailable"
+          description: "Redis exporter reports down"
+
+      - alert: PostgresDown
+        expr: pg_up == 0
+        for: 2m
+        labels:
+          severity: critical
+          annotations:
+            summary: "PostgreSQL unavailable"
+            description: "PostgreSQL exporter reports down"
+
+      - alert: HighCPUUsage
+        expr: rate(container_cpu_usage_seconds_total{container!=""}[5m]) > 0.8
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Container CPU above 80%"
+          description: "CPU usage is {{ $value }}"

@@ -1,0 +1,301 @@
+# GitHub Actions CI/CD Pipeline for Hermes Orchestrator
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  release:
+    types: [published]
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+  DOCKER_BUILDKIT: 1
+
+jobs:
+  # ==========================================
+  # Lint & Type Check
+  # ==========================================
+  lint:
+    name: Lint & Type Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install uv
+        run: pip install uv
+
+      - name: Install dependencies
+        run: |
+          cd hermes-orchestrator
+          uv sync --frozen --all-extras
+
+      - name: Run Ruff (lint)
+        run: |
+          cd hermes-orchestrator
+          uv run ruff check src/
+
+      - name: Run MyPy (type check)
+        run: |
+          cd hermes-orchestrator
+          uv run mypy src/
+
+      - name: Run Ruff (format check)
+        run: |
+          cd hermes-orchestrator
+          uv run ruff format --check src/
+
+      - name: Run Ruff (lint) - Frontend
+        run: |
+          cd cockpit-sin
+          npm ci
+          npm run lint
+
+      - name: Run TypeScript check - Frontend
+        run: |
+          cd cockpit-sin
+          npx tsc --noEmit
+
+  # ==========================================
+  # Test Suite
+  # ==========================================
+  test:
+    name: Test Suite
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: hermes_test
+          POSTGRES_USER: hermes
+          POSTGRES_PASSWORD: test_pass
+        ports: [5432:5432]
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7-alpine
+        ports: [6379:6379]
+        options: --health-cmd "redis-cli ping" --health-interval 10s --health-timeout 5s --health-retries 5
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install uv
+        run: pip install uv
+
+      - name: Install dependencies
+        run: |
+          cd hermes-orchestrator
+          uv sync --frozen --all-extras
+
+      - name: Run database migrations
+        run: |
+          cd hermes-orchestrator
+          DATABASE_URL=postgresql+asyncpg://hermes:test_pass@localhost:5432/hermes_test \
+          uv run alembic upgrade head
+
+      - name: Run pytest
+        run: |
+          cd hermes-orchestrator
+          uv run pytest tests/ -v --tb=short --cov=src --cov-report=xml
+
+      - name: Upload coverage
+        uses: codecov/codecov-action@v4
+        with:
+          files: ./hermes-orchestrator/coverage.xml
+          fail_ci_if_error: false
+
+      - name: Build frontend (verify production build)
+        run: |
+          cd cockpit-sin
+          npm ci
+          npm run build
+
+  # ==========================================
+  # Build & Push Docker Images
+  # ==========================================
+  build:
+    name: Build & Push Images
+    needs: [lint, test]
+    if: github.event_name == 'push' || github.event_name == 'release'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GHCR_TOKEN }}
+
+      - name: Extract metadata for Backend
+        id: meta-backend
+        uses: docker/metadata-action@v5
+        with:
+          images: ghcr.io/${{ github.repository }}/backend
+          tags: |
+            type=ref,event=branch
+            type=ref,event=pr
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+            type=raw,value=latest,enable={{is_default_branch}}
+
+      - name: Build and push Backend
+        uses: docker/build-push-action@v5
+        with:
+          context: ./hermes-orchestrator
+          file: ./hermes-orchestrator/Dockerfile
+          push: true
+          tags: ${{ steps.meta-backend.outputs.tags }}
+          labels: ${{ steps.meta-backend.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Extract metadata for Frontend
+        id: meta-frontend
+        uses: docker/metadata-action@v5
+        with:
+          images: ghcr.io/${{ github.repository }}/frontend
+          tags: |
+            type=ref,event=branch
+            type=ref,event=pr
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+            type=raw,value=latest,enable={{is_default_branch}}
+
+      - name: Build and push Frontend
+        uses: docker/build-push-action@v5
+        with:
+          context: ./cockpit-sin
+          file: ./cockpit-sin/Dockerfile
+          push: true
+          tags: ${{ steps.meta-frontend.outputs.tags }}
+          labels: ${{ steps.meta-frontend.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Extract metadata for Ollama (if needed)
+        id: meta-ollama
+        uses: docker/metadata-action@v5
+        with:
+          images: ghcr.io/${{ github.repository }}/ollama
+          tags: |
+            type=raw,value=latest,enable=true
+
+      - name: Build and push Ollama (with GPU support)
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ./Dockerfile.ollama
+          push: true
+          tags: ${{ steps.meta-ollama.outputs.tags }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # ==========================================
+  # Deploy to Staging
+  # ==========================================
+  deploy-staging:
+    name: Deploy to Staging
+    needs: [build]
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - name: Deploy to Staging
+        run: |
+          echo "Deploying to staging environment..."
+          # Add your staging deployment commands here
+          # e.g., kubectl apply -f k8s/staging/
+          # or docker stack deploy -c docker-compose.staging.yml hermes-staging
+
+  # ==========================================
+  # Deploy to Production
+  # ==========================================
+  deploy-production:
+    name: Deploy to Production
+    needs: [build]
+    if: github.event_name == 'release' && github.event.action == 'published'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Deploy to Production
+        run: |
+          echo "Deploying to production environment..."
+          # Add your production deployment commands here
+          # e.g., kubectl apply -f k8s/production/
+          # or docker stack deploy -c docker-compose.prod.yml hermes
+
+  # ==========================================
+  # Security Scan
+  # ==========================================
+  security:
+    name: Security Scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Trivy vulnerability scanner
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: 'fs'
+          scan-ref: '.'
+          format: 'sarif'
+          output: 'trivy-results.sarif'
+
+      - name: Upload Trivy results to GitHub Security
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: 'trivy-results.sarif'
+
+      - name: Run pip-audit
+        run: |
+          cd hermes-orchestrator
+          uv run pip-audit --desc --format=json --output=pip-audit.json || true
+
+      - name: Upload pip-audit results
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: 'pip-audit.json'
+          category: 'pip-audit'
+
+  # ==========================================
+  # Notify on Failure
+  # ==========================================
+  notify-failure:
+    name: Notify on Failure
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send notification
+        run: |
+          echo "Build failed! Check GitHub Actions for details."
+          # Add Slack/Discord/Email notification here

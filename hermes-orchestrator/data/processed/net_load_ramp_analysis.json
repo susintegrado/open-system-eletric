@@ -1,0 +1,144 @@
+{
+  "title": "Análise Analítica da Rampa Líquida e Efeito Curva do Pato no Sistema Interligado Nacional (SIN)",
+  "period_analyzed": "2023-01 a 2026-10",
+  "definitions": {
+    "net_load_mw": "P_carga - (P_solar + P_eolica)",
+    "net_load_ramp_mw_h": "Delta P_net(t) = P_net(t+1) - P_net(t) = Delta P_carga - Delta P_solar - Delta P_eolica",
+    "hydro_response_correlation": "Corr(Delta P_hidro, Delta P_net)"
+  },
+  "subsystem_dynamics": [
+    {
+      "subsystem": "SE",
+      "nome": "Sudeste / Centro-Oeste",
+      "p95_net_ramp_mw_h": 3988.7,
+      "p99_net_ramp_mw_h": 6035.6,
+      "max_hourly_ramp_up_mw": 10741.99,
+      "max_hourly_ramp_down_mw": -7090.41,
+      "corr_hydro_vs_net_ramp": 0.8904,
+      "sunset_duck_curve_17h_19h": {
+        "avg_solar_drop_mw_h": -1629.2,
+        "avg_load_rise_mw_h": 933.1,
+        "avg_net_ramp_mw_h": 2562.3,
+        "avg_hydro_compensation_mw_h": 1665.97,
+        "hydro_compensation_ratio_pct": 65.0,
+        "max_sunset_ramp_observed_mw_h": 10741.99
+      },
+      "holdout_predictability_2026": {
+        "holdout_hours": 1078,
+        "p95_thr_mw_h": 5600.3,
+        "mae_net_ramp_mw": 1144.5,
+        "rmse_net_ramp_mw": 1527.6,
+        "pearson_r": 0.84,
+        "real_ramp_events": 54,
+        "pred_ramp_events": 54,
+        "POD": 0.944,
+        "FAR": 0.25,
+        "CSI": 0.718
+      }
+    },
+    {
+      "subsystem": "NE",
+      "nome": "Nordeste",
+      "p95_net_ramp_mw_h": 3546.86,
+      "p99_net_ramp_mw_h": 5286.47,
+      "max_hourly_ramp_up_mw": 32140.52,
+      "max_hourly_ramp_down_mw": -29771.98,
+      "corr_hydro_vs_net_ramp": 0.157,
+      "sunset_duck_curve_17h_19h": {
+        "avg_solar_drop_mw_h": -1048.2,
+        "avg_load_rise_mw_h": 253.0,
+        "avg_net_ramp_mw_h": -918.76,
+        "avg_hydro_compensation_mw_h": 622.44,
+        "hydro_compensation_ratio_pct": -67.7,
+        "max_sunset_ramp_observed_mw_h": 5351.04
+      },
+      "holdout_predictability_2026": {
+        "holdout_hours": 3651,
+        "p95_thr_mw_h": 4621.6,
+        "mae_net_ramp_mw": 1155.2,
+        "rmse_net_ramp_mw": 1595.9,
+        "pearson_r": 0.715,
+        "real_ramp_events": 183,
+        "pred_ramp_events": 11,
+        "POD": 0.027,
+        "FAR": 0.583,
+        "CSI": 0.026
+      }
+    },
+    {
+      "subsystem": "S",
+      "nome": "Sul",
+      "p95_net_ramp_mw_h": 1458.46,
+      "p99_net_ramp_mw_h": 1894.11,
+      "max_hourly_ramp_up_mw": 3304.74,
+      "max_hourly_ramp_down_mw": -3516.94,
+      "corr_hydro_vs_net_ramp": 0.6866,
+      "sunset_duck_curve_17h_19h": {
+        "avg_solar_drop_mw_h": -398.0,
+        "avg_load_rise_mw_h": 322.0,
+        "avg_net_ramp_mw_h": 705.0,
+        "avg_hydro_compensation_mw_h": 623.3,
+        "hydro_compensation_ratio_pct": 88.4,
+        "max_sunset_ramp_observed_mw_h": 3304.74
+      },
+      "holdout_predictability_2026": {
+        "holdout_hours": 4030,
+        "p95_thr_mw_h": 1889.7,
+        "mae_net_ramp_mw": 491.8,
+        "rmse_net_ramp_mw": 653.8,
+        "pearson_r": 0.796,
+        "real_ramp_events": 202,
+        "pred_ramp_events": 235,
+        "POD": 0.812,
+        "FAR": 0.333,
+        "CSI": 0.577
+      }
+    },
+    {
+      "subsystem": "N",
+      "nome": "Norte",
+      "p95_net_ramp_mw_h": 508.24,
+      "p99_net_ramp_mw_h": 647.56,
+      "max_hourly_ramp_up_mw": 1960.07,
+      "max_hourly_ramp_down_mw": -3268.4,
+      "corr_hydro_vs_net_ramp": 0.43,
+      "sunset_duck_curve_17h_19h": {
+        "avg_solar_drop_mw_h": -161.4,
+        "avg_load_rise_mw_h": -0.34,
+        "avg_net_ramp_mw_h": 160.4,
+        "avg_hydro_compensation_mw_h": 658.4,
+        "hydro_compensation_ratio_pct": 410.5,
+        "max_sunset_ramp_observed_mw_h": 1032.8
+      },
+      "holdout_predictability_2026": {
+        "holdout_hours": 4006,
+        "p95_thr_mw_h": 634.1,
+        "mae_net_ramp_mw": 136.7,
+        "rmse_net_ramp_mw": 177.9,
+        "pearson_r": 0.846,
+        "real_ramp_events": 201,
+        "pred_ramp_events": 133,
+        "POD": 0.478,
+        "FAR": 0.36,
+        "CSI": 0.376
+      }
+    },
+    {
+      "subsystem": "SIN_TOTAL",
+      "nome": "Sistema Interligado Nacional (Agregado)",
+      "p95_net_ramp_mw_h": 6086.34,
+      "p99_net_ramp_mw_h": 8761.13,
+      "max_hourly_ramp_up_mw": 28653.43,
+      "max_hourly_ramp_down_mw": -32968.29,
+      "corr_hydro_vs_net_ramp": 0.9132,
+      "sunset_duck_curve_17h_19h": {
+        "avg_solar_drop_mw_h": -2990.73,
+        "avg_load_rise_mw_h": 1355.45,
+        "avg_net_ramp_mw_h": 2112.32,
+        "avg_hydro_compensation_mw_h": 3292.28,
+        "hydro_compensation_ratio_pct": 155.86,
+        "max_sunset_ramp_observed_mw_h": 17734.95
+      }
+    }
+  ]
+}

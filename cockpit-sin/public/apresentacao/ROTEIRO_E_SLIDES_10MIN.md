@@ -2,7 +2,7 @@
 ## Entendendo a Curva do Pato nos Meios Energéticos & Arquitetura do Cockpit-SIN
 
 > **Disciplina:** Meios Energéticos  
-> **Grupo:** Luiz, Mateus e Marcos  
+> **Aluno:** Luiz Antonio Goes Junior · **RA:** 183019  
 > **Tempo Total Limite:** 10 minutos (8m30s–9m00s de apresentação + margem para perguntas)  
 > **Arquivo Interativo:** `Documentos/apresentacao/index.html` (modo claro vibrante, animação em loop na capa e sequenciador de ~6s por etapa nos slides 2 a 6).
 
@@ -12,7 +12,7 @@
 
 | Slide | Tema Principal | Minutagem | Duração | Destaque Visual |
 |---|---|---|---|---|
-| **Slide 1** | Capa: A Curva do Pato nos Meios Energéticos | `00:00 - 01:00` | 1m 00s | Animação em loop 24h + Grupo (Luiz, Mateus e Marcos) |
+| **Slide 1** | Capa: A Curva do Pato nos Meios Energéticos | `00:00 - 01:00` | 1m 00s | Animação em loop 24h + Luiz Antonio Goes Junior (RA: 183019) |
 | **Slide 2** | O que é a Curva do Pato? (Passo a Passo) | `01:00 - 03:00` | 2m 00s | Animação sequencial (6s/etapa) + Contexto |
 | **Slide 3** | Meios Energéticos: Energia (MWh) vs. Potência (MW) | `03:00 - 05:00` | 2m 00s | Diagrama Solar/Eólica vs. Hidro/BESS vs. Térmicas/SIN |
 | **Slide 4** | Por que Prever a Rampa Importa na Operação? | `05:00 - 06:45` | 1m 45s | Faixas seguras (P10–P90), Curtailment e Baterias BESS |
@@ -25,9 +25,9 @@
 
 ### SLIDE 1 (`00:00 – 01:00`) — Capa & Abertura
 * **Fala sugerida:**
-  > *"Bom dia a todos! Nosso grupo é formado por Luiz, Mateus e Marcos, e hoje vamos apresentar um tema central da disciplina de Meios Energéticos: a Curva do Pato no Sistema Interligado Nacional.*
+  > *"Bom dia a todos! Meu nome é Luiz Antonio Goes Junior (RA 183019), e hoje vou apresentar um tema central da disciplina de Meios Energéticos: a Curva do Pato no Sistema Interligado Nacional.*
   >
-  > *Enquanto vocês observam a animação em loop funcionando na tela — com geração solar, eólica, hidrelétrica e baterias atendendo o consumo ao longo das 24 horas —, nosso objetivo é explicar de forma simples por que o entardecer se tornou o momento mais desafiador da nossa matriz e mostrar a arquitetura do sistema que construímos para prever e apoiar essa operação."*
+  > *Enquanto vocês observam a animação em loop funcionando na tela — com geração solar, eólica, hidrelétrica e baterias atendendo o consumo ao longo das 24 horas —, meu objetivo é explicar de forma simples por que o entardecer se tornou o momento mais desafiador da nossa matriz e mostrar a arquitetura do sistema construído para prever e apoiar essa operação."*
 
 ---
 
@@ -81,7 +81,7 @@
   > *2. Nenhum meio energético funciona sozinho: solar e eólica precisam de hidrelétricas, baterias, transmissão robusta e coordenação.*
   > *3. Arquiteturas modulares com dados reais — como o Cockpit-SIN ao lado — transformam um desafio físico complexo em operação clara, limpa e segura.*
   >
-  > *Em nome de Luiz, Mateus e Marcos, agradecemos e abrimos para perguntas!"*
+  > *Muito obrigado pela atenção e abro para perguntas!"*
 
 ---
 

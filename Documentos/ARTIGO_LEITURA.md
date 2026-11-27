@@ -1,7 +1,12 @@
 # PREVENDO A CURVA DO PATO NO BRASIL: COMO EQUILIBRAR SOLAR, VENTO E BATERIAS
 ## Uma abordagem integrada e acessível sobre a transição elétrica no Brasil e o sistema Cockpit ONS-SIN
 
-**Autor:** Luiz Antonio Goes Junior — **RA:** 183019 | Curso: Engenharia Civil (Aluno Especial) · Disciplina: Meios Energéticos · Universidade Estadual de Campinas (UNICAMP), Campinas (SP), Brasil, 2026
+**Autor:** Luiz Antonio Goes Junior — **RA:** 183019 | Curso: Engenharia Civil (Aluno Especial)  
+**Instituição:** Universidade Estadual de Campinas (UNICAMP) — Faculdade de Engenharia Civil, Arquitetura e Urbanismo (FECFAU), Departamento de Recursos Hídricos, Energéticos e Ambientais, Campinas (SP), Brasil, 2026  
+**Disciplina:** Meios Energéticos  
+**Docentes Responsáveis:**  
+- **Prof. Dr. Alberto Luiz Francato:** Professor Titular (MS-6) da FECFAU/UNICAMP (Diretor da unidade na gestão 2018–2022); Engenheiro Civil pela EESC-USP (1994), Mestre (1997) e Doutor (2002) em Engenharia Civil (Recursos Hídricos) pela UNICAMP, e Livre-Docente em Planejamento Energético e Sistemas Elétricos pela UNICAMP (2014).  
+- **Prof. Dr. Vinícius de Carvalho Neiva Pinheiro:** Professor Doutor (MS-3.1) do Departamento de Recursos Hídricos da FECFAU/UNICAMP; Engenheiro Civil pela UNICAMP, Mestre (2016) e Doutor (2020) em Engenharia Civil — Recursos Hídricos, Energéticos e Ambientais (Planejamento Energético) pela UNICAMP, com período de Doutorado Sanduíche na Universidade de Princeton (EUA).
 
 ---
 
@@ -51,7 +56,7 @@ Apostar em **um único número fixo** para a hora seguinte é arriscado: se o ve
 
 Em dias calmos, a faixa fica estreita; com clima instável, ela se alarga para alertar o operador. Testado com dados do ONS (2023–2026), o modelo reduziu em **52,8%** o erro horário na eólica do Nordeste e manteve cobertura acima de **80%** nas **16 séries avaliadas** (4 fontes × 4 regiões) [1, 2, 3].
 
-Para suavizar a subida do entardecer, a plataforma simula também **baterias (BESS)** integradas às hidrelétricas (Figura 2): carrega-se o sistema com a sobra solar do meio-dia e descarrega-se às 18h, reduzindo custos de reserva em **49,8%** no cenário nordestino simulado.
+Para suavizar a subida do entardecer, a plataforma simula também **baterias (BESS)** integradas às hidrelétricas, em linha com estudos de despacho ótimo com armazenamento para fontes intermitentes no Brasil desenvolvidos na própria UNICAMP [5] (Figura 2): carrega-se o sistema com a sobra solar do meio-dia e descarrega-se às 18h, reduzindo custos de reserva em **49,8%** no cenário nordestino simulado.
 
 ![Figura 2 — Otimização com Baterias (BESS) e Hidrelétricas](/images/article/figura15_print_despacho_bess.png)
 
@@ -86,3 +91,5 @@ O desafio elétrico do Brasil deixou de ser apenas gerar energia limpa: agora é
 [3] ONS. *Dados Abertos de Geração Horária por Usina*. Disponível em: https://dadosabertos.ons.org.br/. Acesso em: out. 2026.
 
 [4] ONS. *Procedimentos de Rede — Módulo 5: Reserva de Regulação*. Versão 2024. Brasília: ONS.
+
+[5] PINHEIRO, V. C. N. *Despacho Ótimo de Sistemas Elétricos com Armazenamento de Energia para Fontes Intermitentes de Geração no Brasil*. 2020. Tese (Doutorado em Engenharia Civil — Recursos Hídricos, Energéticos e Ambientais) — Faculdade de Engenharia Civil, Arquitetura e Urbanismo, Universidade Estadual de Campinas (UNICAMP), Campinas, 2020.
